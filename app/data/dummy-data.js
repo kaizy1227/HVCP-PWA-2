@@ -42,7 +42,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "1",
         "[Video] Thiết Kế Cafe Đẹp Tại Hà Nội",
-        "/images/thiet_ke_thi_cong/video/1. Thiết Kế Cafe Đẹp Tại Hà Nội.PNG",
+        "/images/thiet_ke_thi_cong/video/1. Thiết Kế Cafe Đẹp Tại Hà Nội.webp",
         [
           "/images/thiet_ke_thi_cong/video/1. Thiết Kế Cafe Đẹp Tại Hà Nội.mp4",
         ]
@@ -50,7 +50,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "3",
         "[Video] Thiết Kế Thi Công Quán Cafe Tại Sơn La",
-        "/images/thiet_ke_thi_cong/video/3. Thiết Kế Thi Công Quán Cafe Tại Sơn La.PNG",
+        "/images/thiet_ke_thi_cong/video/3. Thiết Kế Thi Công Quán Cafe Tại Sơn La.webp",
         [
           "/images/thiet_ke_thi_cong/video/3. Thiết Kế Thi Công Quán Cafe Tại Sơn La.mp4",
         ]
@@ -59,7 +59,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "6",
         "[Video] Thiết Kế Quán Cafe Phong Cách Indochine Tại Vĩnh Yên",
-        "/images/thiet_ke_thi_cong/video/6. Thiết Kế Quán Cafe Phong Cách Indochine Tại Vĩnh Yên.PNG",
+        "/images/thiet_ke_thi_cong/video/6. Thiết Kế Quán Cafe Phong Cách Indochine Tại Vĩnh Yên.webp",
         [
           "/images/thiet_ke_thi_cong/video/6. Thiết Kế Quán Cafe Phong Cách Indochine Tại Vĩnh Yên.mp4",
         ]
@@ -67,7 +67,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "7",
         "[Video] Công Trình Thiết Kế Thi Công Tại Hải Phòng",
-        "/images/thiet_ke_thi_cong/video/7. Công Trình Thiết Kế Thi Công Tại Hải Phòng.PNG",
+        "/images/thiet_ke_thi_cong/video/7. Công Trình Thiết Kế Thi Công Tại Hải Phòng.webp",
         [
           "/images/thiet_ke_thi_cong/video/7. Công Trình Thiết Kế Thi Công Tại Hải Phòng.mp4",
         ]
@@ -75,7 +75,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "8",
         "[Video] Thiết Kế Quán Cafe Sân Vườn _ Hồ Cá Koi",
-        "/images/thiet_ke_thi_cong/video/8. Thiết Kế Quán Cafe Sân Vườn _ Hồ Cá Koi.PNG",
+        "/images/thiet_ke_thi_cong/video/8. Thiết Kế Quán Cafe Sân Vườn _ Hồ Cá Koi.webp",
         [
           "/images/thiet_ke_thi_cong/video/8. Thiết Kế Quán Cafe Sân Vườn _ Hồ Cá Koi.mp4",
         ]
@@ -83,7 +83,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "9",
         "[Video] Setup Quán Cafe Cá Koi Đầu Tiên Tại Hà Nội",
-        "/images/thiet_ke_thi_cong/video/9. Setup Quán Cafe Cá Koi Đầu Tiên Tại Hà Nội.PNG",
+        "/images/thiet_ke_thi_cong/video/9. Setup Quán Cafe Cá Koi Đầu Tiên Tại Hà Nội.webp",
         [
           "/images/thiet_ke_thi_cong/video/9. Setup Quán Cafe Cá Koi Đầu Tiên Tại Hà Nội.mp4",
         ]
@@ -91,7 +91,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "10",
         "[Video] Mẫu Thiết Kế Quán Cafe Sân Vườn Hoa Đẹp",
-        "/images/thiet_ke_thi_cong/video/10. Mẫu Thiết Kế Quán Cafe Sân Vườn Hoa Đẹp.PNG",
+        "/images/thiet_ke_thi_cong/video/10. Mẫu Thiết Kế Quán Cafe Sân Vườn Hoa Đẹp.webp",
         [
           "/images/thiet_ke_thi_cong/video/10. Mẫu Thiết Kế Quán Cafe Sân Vườn Hoa Đẹp.mp4",
         ]
@@ -99,7 +99,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "11",
         "[Video] Thiết Kế Trang Trí Quán Cafe Nhỏ Đẹp Phong Cách Vintage",
-        "/images/thiet_ke_thi_cong/video/11. Thiết Kế Trang Trí Quán Cafe Nhỏ Đẹp Phong Cách Vintage.PNG",
+        "/images/thiet_ke_thi_cong/video/11. Thiết Kế Trang Trí Quán Cafe Nhỏ Đẹp Phong Cách Vintage.webp",
         [
           "/images/thiet_ke_thi_cong/video/11. Thiết Kế Trang Trí Quán Cafe Nhỏ Đẹp Phong Cách Vintage.mp4",
         ]
@@ -107,7 +107,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "12",
         "[Video] Thiết Kế Setup Quán Cafe Sân Vườn Đẹp Tại Hà Nam - Diện Tích 800m",
-        "/images/thiet_ke_thi_cong/video/12. Thiết Kế Setup Quán Cafe Sân Vườn Đẹp Tại Hà Nam - Diện Tích 800m.PNG",
+        "/images/thiet_ke_thi_cong/video/12. Thiết Kế Setup Quán Cafe Sân Vườn Đẹp Tại Hà Nam - Diện Tích 800m.webp",
         [
           "/images/thiet_ke_thi_cong/video/12. Thiết Kế Setup Quán Cafe Sân Vườn Đẹp Tại Hà Nam - Diện Tích 800m.mp4",
         ]
@@ -115,7 +115,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "13",
         "[Video] Thiết Kế Quán Cafe 2 Miền Tiền",
-        "/images/thiet_ke_thi_cong/video/13. Thiết Kế Quán Cafe 2 Miền Tiền.PNG",
+        "/images/thiet_ke_thi_cong/video/13. Thiết Kế Quán Cafe 2 Miền Tiền.webp",
         [
           "/images/thiet_ke_thi_cong/video/13. Thiết Kế Quán Cafe 2 Miền Tiền.mp4",
         ]
@@ -123,7 +123,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "14",
         "[Video] Mở Quán Trà Sữa - Cafe Nhỏ Đẹp 60m2 Với 200 Triệu Tại Hà Nội",
-        "/images/thiet_ke_thi_cong/video/14. Mở Quán Trà Sữa - Cafe Nhỏ Đẹp 60m2 Với 200 Triệu Tại Hà Nội.PNG",
+        "/images/thiet_ke_thi_cong/video/14. Mở Quán Trà Sữa - Cafe Nhỏ Đẹp 60m2 Với 200 Triệu Tại Hà Nội.webp",
         [
           "/images/thiet_ke_thi_cong/video/14. Mở Quán Trà Sữa - Cafe Nhỏ Đẹp 60m2 Với 200 Triệu Tại Hà Nội.mp4",
         ]
@@ -131,7 +131,7 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "15",
         "[Video] Setup Mở Quán Cafe Đẹp Phong Cách indochine - Với 300 Triệu",
-        "/images/thiet_ke_thi_cong/video/15. Setup Mở Quán Cafe Đẹp Phong Cách indochine - Với 300 Triệu.PNG",
+        "/images/thiet_ke_thi_cong/video/15. Setup Mở Quán Cafe Đẹp Phong Cách indochine - Với 300 Triệu.webp",
         [
           "/images/thiet_ke_thi_cong/video/15. Setup Mở Quán Cafe Đẹp Phong Cách indochine - Với 300 Triệu.mp4",
         ]
@@ -140,8 +140,8 @@ export const DESIGNSETUPS = [
   new DesignSetup(
     "8",
     "68 Coffee – Hà Đông Hà Nội",
-    "/images/thiet_ke_thi_cong/1. 68 Coffee – Hà Đông Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/1. 68 Coffee – Hà Đông Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/1. 68 Coffee – Hà Đông Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/1. 68 Coffee – Hà Đông Hà Nội.webp"]
   ),
 
   new DesignSetup(
@@ -159,14 +159,14 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "8",
         "Anya Tea – Lai Châu",
-        "/images/thiet_ke_thi_cong/4. Anya Tea – Lai Châu.jpg",
-        ["/images/thiet_ke_thi_cong/4. Anya Tea – Lai Châu.jpg"]
+        "/images/thiet_ke_thi_cong/4. Anya Tea – Lai Châu.webp",
+        ["/images/thiet_ke_thi_cong/4. Anya Tea – Lai Châu.webp"]
       ),
       new DesignSetup(
         "8",
         "B&B Coffee – Thanh Hóa",
-        "/images/thiet_ke_thi_cong/5. B&B Coffee – Thanh Hóa.jpg",
-        ["/images/thiet_ke_thi_cong/5. B&B Coffee – Thanh Hóa.jpg"]
+        "/images/thiet_ke_thi_cong/5. B&B Coffee – Thanh Hóa.webp",
+        ["/images/thiet_ke_thi_cong/5. B&B Coffee – Thanh Hóa.webp"]
       ),
       new DesignSetup(
         "8",
@@ -177,8 +177,8 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "8",
         "Bờm Garden Coffee – Kim Bảng Hà Nam",
-        "/images/thiet_ke_thi_cong/7. Bờm Garden Coffee – Kim Bảng Hà Nam.jpg",
-        ["/images/thiet_ke_thi_cong/7. Bờm Garden Coffee – Kim Bảng Hà Nam.jpg"]
+        "/images/thiet_ke_thi_cong/7. Bờm Garden Coffee – Kim Bảng Hà Nam.webp",
+        ["/images/thiet_ke_thi_cong/7. Bờm Garden Coffee – Kim Bảng Hà Nam.webp"]
       ),
       new DesignSetup(
         "8",
@@ -195,44 +195,44 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "8",
         "Cafe indochine Quảng Ninh",
-        "/images/thiet_ke_thi_cong/10. Cafe indochine Quảng Ninh.jpg",
-        ["/images/thiet_ke_thi_cong/10. Cafe indochine Quảng Ninh.jpg"]
+        "/images/thiet_ke_thi_cong/10. Cafe indochine Quảng Ninh.webp",
+        ["/images/thiet_ke_thi_cong/10. Cafe indochine Quảng Ninh.webp"]
       ),
       new DesignSetup(
         "8",
         "Cafe Sách Bình An – Gia Lâm Hà Nội",
-        "/images/thiet_ke_thi_cong/11. Cafe Sách Bình An – Gia Lâm Hà Nội.jpg",
-        ["/images/thiet_ke_thi_cong/11. Cafe Sách Bình An – Gia Lâm Hà Nội.jpg"]
+        "/images/thiet_ke_thi_cong/11. Cafe Sách Bình An – Gia Lâm Hà Nội.webp",
+        ["/images/thiet_ke_thi_cong/11. Cafe Sách Bình An – Gia Lâm Hà Nội.webp"]
       ),
       new DesignSetup(
         "8",
         "Cafe Sân Vườn The Garden – Vĩnh Phúc",
-        "/images/thiet_ke_thi_cong/12. Cafe Sân Vườn The Garden – Vĩnh Phúc.jpg",
-        ["/images/thiet_ke_thi_cong/12. Cafe Sân Vườn The Garden – Vĩnh Phúc.jpg"]
+        "/images/thiet_ke_thi_cong/12. Cafe Sân Vườn The Garden – Vĩnh Phúc.webp",
+        ["/images/thiet_ke_thi_cong/12. Cafe Sân Vườn The Garden – Vĩnh Phúc.webp"]
       ),
       new DesignSetup(
         "8",
         "Cafe Sân Vườn Tropical – Nam Định",
-        "/images/thiet_ke_thi_cong/13. Cafe Sân Vườn Tropical – Nam Định.jpg",
-        ["/images/thiet_ke_thi_cong/13. Cafe Sân Vườn Tropical – Nam Định.jpg"]
+        "/images/thiet_ke_thi_cong/13. Cafe Sân Vườn Tropical – Nam Định.webp",
+        ["/images/thiet_ke_thi_cong/13. Cafe Sân Vườn Tropical – Nam Định.webp"]
       ),
       new DesignSetup(
         "8",
         "Casa Tea – Bắc Ninh",
-        "/images/thiet_ke_thi_cong/14. Casa Tea – Bắc Ninh.jpg",
-        ["/images/thiet_ke_thi_cong/14. Casa Tea – Bắc Ninh.jpg"]
+        "/images/thiet_ke_thi_cong/14. Casa Tea – Bắc Ninh.webp",
+        ["/images/thiet_ke_thi_cong/14. Casa Tea – Bắc Ninh.webp"]
       ),
       new DesignSetup(
         "8",
         "Châu Coffee – Hà Đông Hà Nội",
-        "/images/thiet_ke_thi_cong/15. Châu Coffee – Hà Đông Hà Nội.jpg",
-        ["/images/thiet_ke_thi_cong/15. Châu Coffee – Hà Đông Hà Nội.jpg"]
+        "/images/thiet_ke_thi_cong/15. Châu Coffee – Hà Đông Hà Nội.webp",
+        ["/images/thiet_ke_thi_cong/15. Châu Coffee – Hà Đông Hà Nội.webp"]
       ),
       new DesignSetup(
         "8",
         "Coffee And Tea – Cao Bằng",
-        "/images/thiet_ke_thi_cong/16. Coffee And Tea – Cao Bằng.jpg",
-        ["/images/thiet_ke_thi_cong/16. Coffee And Tea – Cao Bằng.jpg"]
+        "/images/thiet_ke_thi_cong/16. Coffee And Tea – Cao Bằng.webp",
+        ["/images/thiet_ke_thi_cong/16. Coffee And Tea – Cao Bằng.webp"]
       ),
       new DesignSetup(
         "8",
@@ -243,20 +243,20 @@ export const DESIGNSETUPS = [
       new DesignSetup(
         "8",
         "Coffee And Tea Mộc – Yên Bái",
-        "/images/thiet_ke_thi_cong/18. Coffee And Tea Mộc – Yên Bái.jpg",
-        ["/images/thiet_ke_thi_cong/18. Coffee And Tea Mộc – Yên Bái.jpg"]
+        "/images/thiet_ke_thi_cong/18. Coffee And Tea Mộc – Yên Bái.webp",
+        ["/images/thiet_ke_thi_cong/18. Coffee And Tea Mộc – Yên Bái.webp"]
       ),
       new DesignSetup(
         "8",
         "Coffee Danh Lam – Quảng Nam",
-        "/images/thiet_ke_thi_cong/19. Coffee Danh Lam – Quảng Nam.jpg",
-        ["/images/thiet_ke_thi_cong/19. Coffee Danh Lam – Quảng Nam.jpg"]
+        "/images/thiet_ke_thi_cong/19. Coffee Danh Lam – Quảng Nam.webp",
+        ["/images/thiet_ke_thi_cong/19. Coffee Danh Lam – Quảng Nam.webp"]
       ),
       new DesignSetup(
         "8",
         "Coffee Gió – Đan Phượng Hà Nội",
-        "/images/thiet_ke_thi_cong/20. Coffee Gió – Đan Phượng Hà Nội.jpg",
-        ["/images/thiet_ke_thi_cong/20. Coffee Gió – Đan Phượng Hà Nội.jpg"]
+        "/images/thiet_ke_thi_cong/20. Coffee Gió – Đan Phượng Hà Nội.webp",
+        ["/images/thiet_ke_thi_cong/20. Coffee Gió – Đan Phượng Hà Nội.webp"]
       ),
 
     new DesignSetup(
@@ -268,14 +268,14 @@ export const DESIGNSETUPS = [
     new DesignSetup(
       "8",
       "D Lam Coffee – Kim Mã Hà Nội",
-      "/images/thiet_ke_thi_cong/22. D Lam Coffee – Kim Mã Hà Nội.jpg",
-      ["/images/thiet_ke_thi_cong/22. D Lam Coffee – Kim Mã Hà Nội.jpg"]
+      "/images/thiet_ke_thi_cong/22. D Lam Coffee – Kim Mã Hà Nội.webp",
+      ["/images/thiet_ke_thi_cong/22. D Lam Coffee – Kim Mã Hà Nội.webp"]
     ),
     new DesignSetup(
       "8",
       "Đậu Coffee Tea – Quảng Ninh",
-      "/images/thiet_ke_thi_cong/23. Đậu Coffee Tea – Quảng Ninh.jpg",
-      ["/images/thiet_ke_thi_cong/23. Đậu Coffee Tea – Quảng Ninh.jpg"]
+      "/images/thiet_ke_thi_cong/23. Đậu Coffee Tea – Quảng Ninh.webp",
+      ["/images/thiet_ke_thi_cong/23. Đậu Coffee Tea – Quảng Ninh.webp"]
     ),
     new DesignSetup(
       "8",
@@ -286,8 +286,8 @@ export const DESIGNSETUPS = [
     new DesignSetup(
       "8",
       "Đông Dương Coffee – Đông Anh Hà Nội",
-      "/images/thiet_ke_thi_cong/25. Đông Dương Coffee – Đông Anh Hà Nội.jpg",
-      ["/images/thiet_ke_thi_cong/25. Đông Dương Coffee – Đông Anh Hà Nội.jpg"]
+      "/images/thiet_ke_thi_cong/25. Đông Dương Coffee – Đông Anh Hà Nội.webp",
+      ["/images/thiet_ke_thi_cong/25. Đông Dương Coffee – Đông Anh Hà Nội.webp"]
     ),
     new DesignSetup(
       "8",
@@ -298,201 +298,201 @@ export const DESIGNSETUPS = [
     new DesignSetup(
       "8",
       "Hayla Coffee – Sơn Tây Hà Nội",
-      "/images/thiet_ke_thi_cong/27. Hayla Coffee – Sơn Tây Hà Nội.jpg",
-      ["/images/thiet_ke_thi_cong/27. Hayla Coffee – Sơn Tây Hà Nội.jpg"]
+      "/images/thiet_ke_thi_cong/27. Hayla Coffee – Sơn Tây Hà Nội.webp",
+      ["/images/thiet_ke_thi_cong/27. Hayla Coffee – Sơn Tây Hà Nội.webp"]
     ),
     new DesignSetup(
       "8",
       "Hẻm Quán – Hà Tĩnh",
-      "/images/thiet_ke_thi_cong/28. Hẻm Quán – Hà Tĩnh.jpg",
-      ["/images/thiet_ke_thi_cong/28. Hẻm Quán – Hà Tĩnh.jpg"]
+      "/images/thiet_ke_thi_cong/28. Hẻm Quán – Hà Tĩnh.webp",
+      ["/images/thiet_ke_thi_cong/28. Hẻm Quán – Hà Tĩnh.webp"]
     ),
     new DesignSetup(
       "8",
       "Huê Khánh Coffee + Tea – Cao Bằng",
-      "/images/thiet_ke_thi_cong/29. Huê Khánh Coffee + Tea – Cao Bằng.jpg",
-      ["/images/thiet_ke_thi_cong/29. Huê Khánh Coffee + Tea – Cao Bằng.jpg"]
+      "/images/thiet_ke_thi_cong/29. Huê Khánh Coffee + Tea – Cao Bằng.webp",
+      ["/images/thiet_ke_thi_cong/29. Huê Khánh Coffee + Tea – Cao Bằng.webp"]
     ),
     new DesignSetup(
       "8",
       "ichigo Coffee – Tea – Thái Bình",
-      "/images/thiet_ke_thi_cong/30. ichigo Coffee – Tea – Thái Bình.jpg",
-      ["/images/thiet_ke_thi_cong/30. ichigo Coffee – Tea – Thái Bình.jpg"]
+      "/images/thiet_ke_thi_cong/30. ichigo Coffee – Tea – Thái Bình.webp",
+      ["/images/thiet_ke_thi_cong/30. ichigo Coffee – Tea – Thái Bình.webp"]
     ),
     new DesignSetup(
       "8",
       "King Koi Coffee – Tp Lào Cai",
-      "/images/thiet_ke_thi_cong/31. King Koi Coffee – Tp Lào Cai.jpg",
-      ["/images/thiet_ke_thi_cong/31. King Koi Coffee – Tp Lào Cai.jpg"]
+      "/images/thiet_ke_thi_cong/31. King Koi Coffee – Tp Lào Cai.webp",
+      ["/images/thiet_ke_thi_cong/31. King Koi Coffee – Tp Lào Cai.webp"]
     ),
     new DesignSetup(
       "8",
       "Koi And You – Tuyên Quang",
-      "/images/thiet_ke_thi_cong/32. Koi And You – Tuyên Quang.jpg",
-      ["/images/thiet_ke_thi_cong/32. Koi And You – Tuyên Quang.jpg"]
+      "/images/thiet_ke_thi_cong/32. Koi And You – Tuyên Quang.webp",
+      ["/images/thiet_ke_thi_cong/32. Koi And You – Tuyên Quang.webp"]
     ),
     new DesignSetup(
       "8",
       "Koi And You Cafe – Su Phì Hà Giang",
-      "/images/thiet_ke_thi_cong/33. Koi And You Cafe – Su Phì Hà Giang.jpg",
-      ["/images/thiet_ke_thi_cong/33. Koi And You Cafe – Su Phì Hà Giang.jpg"]
+      "/images/thiet_ke_thi_cong/33. Koi And You Cafe – Su Phì Hà Giang.webp",
+      ["/images/thiet_ke_thi_cong/33. Koi And You Cafe – Su Phì Hà Giang.webp"]
     ),
     new DesignSetup(
       "8",
       "Lucky Tea – Bắc Giang",
-      "/images/thiet_ke_thi_cong/34. Lucky Tea – Bắc Giang.jpg",
-      ["/images/thiet_ke_thi_cong/34. Lucky Tea – Bắc Giang.jpg"]
+      "/images/thiet_ke_thi_cong/34. Lucky Tea – Bắc Giang.webp",
+      ["/images/thiet_ke_thi_cong/34. Lucky Tea – Bắc Giang.webp"]
     ),
     new DesignSetup(
       "8",
       "Mi Coffee – Quảng Ninh",
-      "/images/thiet_ke_thi_cong/35. Mi Coffee – Quảng Ninh.jpg",
-      ["/images/thiet_ke_thi_cong/35. Mi Coffee – Quảng Ninh.jpg"]
+      "/images/thiet_ke_thi_cong/35. Mi Coffee – Quảng Ninh.webp",
+      ["/images/thiet_ke_thi_cong/35. Mi Coffee – Quảng Ninh.webp"]
     ),
     new DesignSetup(
       "8",
       "Mi Mi Tea – Thanh Hóa",
-      "/images/thiet_ke_thi_cong/36. Mi Mi Tea – Thanh Hóa.jpg",
-      ["/images/thiet_ke_thi_cong/36. Mi Mi Tea – Thanh Hóa.jpg"]
+      "/images/thiet_ke_thi_cong/36. Mi Mi Tea – Thanh Hóa.webp",
+      ["/images/thiet_ke_thi_cong/36. Mi Mi Tea – Thanh Hóa.webp"]
     ),
     new DesignSetup(
       "8",
       "Mill Tea – Hòa Bình",
-      "/images/thiet_ke_thi_cong/37. Mill Tea – Hòa Bình.jpg",
-      ["/images/thiet_ke_thi_cong/37. Mill Tea – Hòa Bình.jpg"]
+      "/images/thiet_ke_thi_cong/37. Mill Tea – Hòa Bình.webp",
+      ["/images/thiet_ke_thi_cong/37. Mill Tea – Hòa Bình.webp"]
     ),
     new DesignSetup(
       "8",
       "Miria Hải Phòng",
-      "/images/thiet_ke_thi_cong/38. Miria Hải Phòng.jpg",
-      ["/images/thiet_ke_thi_cong/38. Miria Hải Phòng.jpg"]
+      "/images/thiet_ke_thi_cong/38. Miria Hải Phòng.webp",
+      ["/images/thiet_ke_thi_cong/38. Miria Hải Phòng.webp"]
     ),
     new DesignSetup(
       "8",
       "Nắng Cafe – Thuận Thành Bắc Ninh",
-      "/images/thiet_ke_thi_cong/39. Nắng Cafe – Thuận Thành Bắc Ninh.jpg",
-      ["/images/thiet_ke_thi_cong/39. Nắng Cafe – Thuận Thành Bắc Ninh.jpg"]
+      "/images/thiet_ke_thi_cong/39. Nắng Cafe – Thuận Thành Bắc Ninh.webp",
+      ["/images/thiet_ke_thi_cong/39. Nắng Cafe – Thuận Thành Bắc Ninh.webp"]
     ),
     new DesignSetup(
       "8",
       "No1 Coffee Tại Cầu Giấy – Hà Nội",
-      "/images/thiet_ke_thi_cong/40. No1 Coffee Tại Cầu Giấy – Hà Nội.jpg",
-      ["/images/thiet_ke_thi_cong/40. No1 Coffee Tại Cầu Giấy – Hà Nội.jpg"]
+      "/images/thiet_ke_thi_cong/40. No1 Coffee Tại Cầu Giấy – Hà Nội.webp",
+      ["/images/thiet_ke_thi_cong/40. No1 Coffee Tại Cầu Giấy – Hà Nội.webp"]
     ),
 
   new DesignSetup(
     "8",
     "One Coffee Tea – Bắc Giang",
-    "/images/thiet_ke_thi_cong/41. One Coffee Tea – Bắc Giang.jpg",
-    ["/images/thiet_ke_thi_cong/41. One Coffee Tea – Bắc Giang.jpg"]
+    "/images/thiet_ke_thi_cong/41. One Coffee Tea – Bắc Giang.webp",
+    ["/images/thiet_ke_thi_cong/41. One Coffee Tea – Bắc Giang.webp"]
   ),
   new DesignSetup(
     "8",
     "Paris Tiệm Trà Chanh – Hà Nam",
-    "/images/thiet_ke_thi_cong/42. Paris Tiệm Trà Chanh – Hà Nam.jpg",
-    ["/images/thiet_ke_thi_cong/42. Paris Tiệm Trà Chanh – Hà Nam.jpg"]
+    "/images/thiet_ke_thi_cong/42. Paris Tiệm Trà Chanh – Hà Nam.webp",
+    ["/images/thiet_ke_thi_cong/42. Paris Tiệm Trà Chanh – Hà Nam.webp"]
   ),
   new DesignSetup(
     "8",
     "Quán Cafe E coffee – Vĩnh Phúc",
-    "/images/thiet_ke_thi_cong/43. Quán Cafe E coffee – Vĩnh Phúc.jpg",
-    ["/images/thiet_ke_thi_cong/43. Quán Cafe E coffee – Vĩnh Phúc.jpg"]
+    "/images/thiet_ke_thi_cong/43. Quán Cafe E coffee – Vĩnh Phúc.webp",
+    ["/images/thiet_ke_thi_cong/43. Quán Cafe E coffee – Vĩnh Phúc.webp"]
   ),
   new DesignSetup(
     "8",
     "Quán Kem Tươi Cam – Hà Tĩnh",
-    "/images/thiet_ke_thi_cong/44. Quán Kem Tươi Cam – Hà Tĩnh.jpg",
-    ["/images/thiet_ke_thi_cong/44. Quán Kem Tươi Cam – Hà Tĩnh.jpg"]
+    "/images/thiet_ke_thi_cong/44. Quán Kem Tươi Cam – Hà Tĩnh.webp",
+    ["/images/thiet_ke_thi_cong/44. Quán Kem Tươi Cam – Hà Tĩnh.webp"]
   ),
   new DesignSetup(
     "8",
     "Queen Coffee – Gia Lâm Hà Nội",
-    "/images/thiet_ke_thi_cong/45. Queen Coffee – Gia Lâm Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/45. Queen Coffee – Gia Lâm Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/45. Queen Coffee – Gia Lâm Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/45. Queen Coffee – Gia Lâm Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Sữa Chua Trân Châu – Hải Dương",
-    "/images/thiet_ke_thi_cong/46. Sữa Chua Trân Châu – Hải Dương.jpg",
-    ["/images/thiet_ke_thi_cong/46. Sữa Chua Trân Châu – Hải Dương.jpg"]
+    "/images/thiet_ke_thi_cong/46. Sữa Chua Trân Châu – Hải Dương.webp",
+    ["/images/thiet_ke_thi_cong/46. Sữa Chua Trân Châu – Hải Dương.webp"]
   ),
   new DesignSetup(
     "8",
     "Sung Coffee – Hạ Long Quảng Ninh",
-    "/images/thiet_ke_thi_cong/47. Sung Coffee – Hạ Long Quảng Ninh.jpg",
-    ["/images/thiet_ke_thi_cong/47. Sung Coffee – Hạ Long Quảng Ninh.jpg"]
+    "/images/thiet_ke_thi_cong/47. Sung Coffee – Hạ Long Quảng Ninh.webp",
+    ["/images/thiet_ke_thi_cong/47. Sung Coffee – Hạ Long Quảng Ninh.webp"]
   ),
   new DesignSetup(
     "8",
     "Thảo Nguyên Coffee – Ecopark Hà Nội",
-    "/images/thiet_ke_thi_cong/48. Thảo Nguyên Coffee – Ecopark Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/48. Thảo Nguyên Coffee – Ecopark Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/48. Thảo Nguyên Coffee – Ecopark Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/48. Thảo Nguyên Coffee – Ecopark Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Thu Thắng Coffee – Vĩnh Phúc",
-    "/images/thiet_ke_thi_cong/49. Thu Thắng Coffee – Vĩnh Phúc.jpg",
-    ["/images/thiet_ke_thi_cong/49. Thu Thắng Coffee – Vĩnh Phúc.jpg"]
+    "/images/thiet_ke_thi_cong/49. Thu Thắng Coffee – Vĩnh Phúc.webp",
+    ["/images/thiet_ke_thi_cong/49. Thu Thắng Coffee – Vĩnh Phúc.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiệm Trà Chanh – Đông Anh Hà Nội",
-    "/images/thiet_ke_thi_cong/50. Tiệm Trà Chanh – Đông Anh Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/50. Tiệm Trà Chanh – Đông Anh Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/50. Tiệm Trà Chanh – Đông Anh Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/50. Tiệm Trà Chanh – Đông Anh Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiệm Trà Chanh – Tĩnh Gia Thanh Hóa",
-    "/images/thiet_ke_thi_cong/51. Tiệm Trà Chanh – Tĩnh Gia Thanh Hóa.jpg",
-    ["/images/thiet_ke_thi_cong/51. Tiệm Trà Chanh – Tĩnh Gia Thanh Hóa.jpg"]
+    "/images/thiet_ke_thi_cong/51. Tiệm Trà Chanh – Tĩnh Gia Thanh Hóa.webp",
+    ["/images/thiet_ke_thi_cong/51. Tiệm Trà Chanh – Tĩnh Gia Thanh Hóa.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiệm Trà Chanh Phố – Thanh Hóa",
-    "/images/thiet_ke_thi_cong/52. Tiệm Trà Chanh Phố – Thanh Hóa.jpg",
-    ["/images/thiet_ke_thi_cong/52. Tiệm Trà Chanh Phố – Thanh Hóa.jpg"]
+    "/images/thiet_ke_thi_cong/52. Tiệm Trà Chanh Phố – Thanh Hóa.webp",
+    ["/images/thiet_ke_thi_cong/52. Tiệm Trà Chanh Phố – Thanh Hóa.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiệm Trà Chanh Tại Mê Linh – Hà Nội",
-    "/images/thiet_ke_thi_cong/53. Tiệm Trà Chanh Tại Mê Linh – Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/53. Tiệm Trà Chanh Tại Mê Linh – Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/53. Tiệm Trà Chanh Tại Mê Linh – Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/53. Tiệm Trà Chanh Tại Mê Linh – Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiệm Trà Chanh Tmore – Yên Bái",
-    "/images/thiet_ke_thi_cong/54. Tiệm Trà Chanh Tmore – Yên Bái.jpg",
-    ["/images/thiet_ke_thi_cong/54. Tiệm Trà Chanh Tmore – Yên Bái.jpg"]
+    "/images/thiet_ke_thi_cong/54. Tiệm Trà Chanh Tmore – Yên Bái.webp",
+    ["/images/thiet_ke_thi_cong/54. Tiệm Trà Chanh Tmore – Yên Bái.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiệm Trà Sữa – Bắc Giang",
-    "/images/thiet_ke_thi_cong/55. Tiệm Trà Sữa – Bắc Giang.jpg",
-    ["/images/thiet_ke_thi_cong/55. Tiệm Trà Sữa – Bắc Giang.jpg"]
+    "/images/thiet_ke_thi_cong/55. Tiệm Trà Sữa – Bắc Giang.webp",
+    ["/images/thiet_ke_thi_cong/55. Tiệm Trà Sữa – Bắc Giang.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiến Mạnh Store Cafe – Cầu Giấy Hà Nội",
-    "/images/thiet_ke_thi_cong/56. Tiến Mạnh Store Cafe – Cầu Giấy Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/56. Tiến Mạnh Store Cafe – Cầu Giấy Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/56. Tiến Mạnh Store Cafe – Cầu Giấy Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/56. Tiến Mạnh Store Cafe – Cầu Giấy Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Tiktak View Coffee – Đông Anh Hà Nội",
-    "/images/thiet_ke_thi_cong/57. Tiktak View Coffee – Đông Anh Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/57. Tiktak View Coffee – Đông Anh Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/57. Tiktak View Coffee – Đông Anh Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/57. Tiktak View Coffee – Đông Anh Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Tokyo Tea – Vĩnh Phúc",
-    "/images/thiet_ke_thi_cong/58. Tokyo Tea – Vĩnh Phúc.jpg",
-    ["/images/thiet_ke_thi_cong/58. Tokyo Tea – Vĩnh Phúc.jpg"]
+    "/images/thiet_ke_thi_cong/58. Tokyo Tea – Vĩnh Phúc.webp",
+    ["/images/thiet_ke_thi_cong/58. Tokyo Tea – Vĩnh Phúc.webp"]
   ),
   new DesignSetup(
     "8",
     "Trà Chanh Chill – Ba Đình Hà Nội",
-    "/images/thiet_ke_thi_cong/59. Trà Chanh Chill – Ba Đình Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/59. Trà Chanh Chill – Ba Đình Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/59. Trà Chanh Chill – Ba Đình Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/59. Trà Chanh Chill – Ba Đình Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
@@ -503,20 +503,20 @@ export const DESIGNSETUPS = [
   new DesignSetup(
     "8",
     "Trà Sữa 2T – Bắc Giang",
-    "/images/thiet_ke_thi_cong/61. Trà Sữa 2T – Bắc Giang.jpg",
-    ["/images/thiet_ke_thi_cong/61. Trà Sữa 2T – Bắc Giang.jpg"]
+    "/images/thiet_ke_thi_cong/61. Trà Sữa 2T – Bắc Giang.webp",
+    ["/images/thiet_ke_thi_cong/61. Trà Sữa 2T – Bắc Giang.webp"]
   ),
   new DesignSetup(
     "8",
     "Trà Sữa Chou – Long Biên Hà Nội",
-    "/images/thiet_ke_thi_cong/62. Trà Sữa Chou – Long Biên Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/62. Trà Sữa Chou – Long Biên Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/62. Trà Sữa Chou – Long Biên Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/62. Trà Sữa Chou – Long Biên Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
     "Trà Sữa Crush – Thạch Thất Hà Nội",
-    "/images/thiet_ke_thi_cong/63. Trà Sữa Crush – Thạch Thất Hà Nội.jpg",
-    ["/images/thiet_ke_thi_cong/63. Trà Sữa Crush – Thạch Thất Hà Nội.jpg"]
+    "/images/thiet_ke_thi_cong/63. Trà Sữa Crush – Thạch Thất Hà Nội.webp",
+    ["/images/thiet_ke_thi_cong/63. Trà Sữa Crush – Thạch Thất Hà Nội.webp"]
   ),
   new DesignSetup(
     "8",
@@ -527,20 +527,20 @@ export const DESIGNSETUPS = [
   new DesignSetup(
     "8",
     "Trà Sữa Tocotoco Nghệ An",
-    "/images/thiet_ke_thi_cong/65. Trà Sữa Tocotoco Nghệ An.jpg",
-    ["/images/thiet_ke_thi_cong/65. Trà Sữa Tocotoco Nghệ An.jpg"]
+    "/images/thiet_ke_thi_cong/65. Trà Sữa Tocotoco Nghệ An.webp",
+    ["/images/thiet_ke_thi_cong/65. Trà Sữa Tocotoco Nghệ An.webp"]
   ),
   new DesignSetup(
     "8",
     "Trung Nguyên E- Coffee Hải Dương",
-    "/images/thiet_ke_thi_cong/66. Trung Nguyên E- Coffee Hải Dương.jpg",
-    ["/images/thiet_ke_thi_cong/66. Trung Nguyên E- Coffee Hải Dương.jpg"]
+    "/images/thiet_ke_thi_cong/66. Trung Nguyên E- Coffee Hải Dương.webp",
+    ["/images/thiet_ke_thi_cong/66. Trung Nguyên E- Coffee Hải Dương.webp"]
   ),
   new DesignSetup(
     "8",
     "Cafe Khung Thép Tiền Chế – Yên Bái",
-    "/images/thiet_ke_thi_cong/67. Xây Dựng Quán Cafe Khung Thép Tiền Chế – Yên Bái.jpg",
-    ["/images/thiet_ke_thi_cong/67. Xây Dựng Quán Cafe Khung Thép Tiền Chế – Yên Bái.jpg"]
+    "/images/thiet_ke_thi_cong/67. Xây Dựng Quán Cafe Khung Thép Tiền Chế – Yên Bái.webp",
+    ["/images/thiet_ke_thi_cong/67. Xây Dựng Quán Cafe Khung Thép Tiền Chế – Yên Bái.webp"]
   ),
 ];
 
@@ -572,9 +572,9 @@ export const FULLSERVICES = [
     "1",
     ["dich_vu_tron_bo"],
     "Gói Setup Quán Cafe Trọn Gói",
-    '/images/tron_bo_dich_vu/dich_vu_tron_bo/dich_vu_tron_bo.png' ,
+    '/images/tron_bo_dich_vu/dich_vu_tron_bo/dich_vu_tron_bo.webp' ,
     [
-      '/images/tron_bo_dich_vu/dich_vu_tron_bo/dich_vu_tron_bo.png' ,
+      '/images/tron_bo_dich_vu/dich_vu_tron_bo/dich_vu_tron_bo.webp' ,
     ],
     "Gói dịch vụ trọn gói từ thiết kế, setup quầy pha chế đến đào tạo nhân viên vận hành."
   ),
@@ -583,9 +583,9 @@ export const FULLSERVICES = [
     "1",
     ["dao_tao_pha_che"],
     "Khóa Học Pha Chế Chuyên Nghiệp",
-    '/images/tron_bo_dich_vu/dao_tao_pha_che/dao_tao_pha_che.jpg' ,
+    '/images/Course/Danh_Sach_Khoa_Hoc/danh_sach.webp' ,
     [
-      '/images/tron_bo_dich_vu/dao_tao_pha_che/dao_tao_pha_che.jpg' ,
+      '/images/Course/Danh_Sach_Khoa_Hoc/danh_sach.webp' ,
     ],
     "Chương trình đào tạo bài bản cho Barista, từ cơ bản đến nâng cao, phù hợp cho mở quán."
   ),
@@ -594,9 +594,9 @@ export const FULLSERVICES = [
     "1",
     ["khoa_khoi_nghiep"],
     "Khóa khởi nghiệp",
-     '/images/tron_bo_dich_vu/khoa_khoi_nghiep/khoa_khoi_nghiep.jpg' ,
+     '/images/tron_bo_dich_vu/khoa_khoi_nghiep/khoa_khoi_nghiep.webp' ,
     [
-      '/images/tron_bo_dich_vu/khoa_khoi_nghiep/khoa_khoi_nghiep.jpg' ,
+      '/images/tron_bo_dich_vu/khoa_khoi_nghiep/khoa_khoi_nghiep.webp' ,
     ],
     "Hướng dẫn khởi nghiệp, nâng cao kiến thức quản lý và vận hành quán tối ưu."
   ),
@@ -605,9 +605,9 @@ export const FULLSERVICES = [
     "1",
     ["dao_tao_tai_quan"],
     "Đào Tạo Tại Quán",
-    'images/tron_bo_dich_vu/dao_tao_tai_quan/dao_tao_tai_quan.png',
+    'images/tron_bo_dich_vu/dao_tao_tai_quan/dao_tao_tai_quan.webp',
     [
-      'images/tron_bo_dich_vu/dao_tao_tai_quan/dao_tao_tai_quan.png',
+      'images/tron_bo_dich_vu/dao_tao_tai_quan/dao_tao_tai_quan.webp',
     ],
     "Khóa học chuyên sâu giúp chủ quán nắm vững quy trình quản lý, kiểm soát chi phí hiệu quả."
   ),
@@ -616,9 +616,9 @@ export const FULLSERVICES = [
     "1",
     ["dao_tao_van_hanh"],
     "Đào Tạo Quản Lý Vận Hành",
-    'images/tron_bo_dich_vu/dao_tao_quan_ly_van_hanh/dao_tao_quan_ly_van_hanh.png',
+    'images/tron_bo_dich_vu/dao_tao_quan_ly_van_hanh/dao_tao_quan_ly_van_hanh.webp',
     [
-      'images/tron_bo_dich_vu/dao_tao_quan_ly_van_hanh/dao_tao_quan_ly_van_hanh.png',
+      'images/tron_bo_dich_vu/dao_tao_quan_ly_van_hanh/dao_tao_quan_ly_van_hanh.webp',
       { uri: "https://cdn.dieptra.com/services/manage1.jpg" },
     ],
     "Khóa học chuyên sâu giúp chủ quán nắm vững quy trình quản lý, kiểm soát chi phí hiệu quả."
@@ -628,9 +628,9 @@ export const FULLSERVICES = [
     "1",
     ["setup_menu"],
     "Thiết Kế Setup Menu",
-    '/images/tron_bo_dich_vu/setup_menu/setup_menu.jpg' ,
+    '/images/tron_bo_dich_vu/setup_menu/setup_menu.webp' ,
     [
-      '/images/tron_bo_dich_vu/setup_menu/setup_menu.jpg' ,
+      '/images/tron_bo_dich_vu/setup_menu/setup_menu.webp' ,
       { uri: "https://cdn.dieptra.com/services/menu1.jpg" },
     ],
     "Thiết kế menu, tính cost, định lượng công thức và layout trình bày chuyên nghiệp."
@@ -640,9 +640,9 @@ export const FULLSERVICES = [
     "1",
     ["tron_bo_combo_thu_ngan"],
     "Trọn Bộ Combo Thu Ngân",
-    '/images/tron_bo_dich_vu/tron_bo_combo_thu_ngan/tron_bo_combo_thu_ngan.png' ,
+    '/images/tron_bo_dich_vu/tron_bo_combo_thu_ngan/tron_bo_combo_thu_ngan.webp' ,
     [
-      '/images/tron_bo_dich_vu/tron_bo_combo_thu_ngan/tron_bo_combo_thu_ngan.png' ,
+      '/images/tron_bo_dich_vu/tron_bo_combo_thu_ngan/tron_bo_combo_thu_ngan.webp' ,
     ],
     "Gói combo gồm phần mềm quản lý, máy POS, máy in bill, két tiền — sẵn sàng sử dụng ngay."
   ),
@@ -651,10 +651,10 @@ export const FULLSERVICES = [
     "11a",
     ["thiet_ke_thi_cong"],
     "Thiết Kế Thi Công",
-    '/images/tron_bo_dich_vu/thiet_ke_thi_cong/thiet_ke_thi_cong_01.jpg' ,
+    '/images/tron_bo_dich_vu/thiet_ke_thi_cong/thiet_ke_thi_cong_01.webp' ,
     [
-      '/images/tron_bo_dich_vu/thiet_ke_thi_cong/thiet_ke_thi_cong_01.jpg' ,
-      '/images/tron_bo_dich_vu/thiet_ke_thi_cong/thiet_ke_thi_cong_02.jpg' ,
+      '/images/tron_bo_dich_vu/thiet_ke_thi_cong/thiet_ke_thi_cong_01.webp' ,
+      '/images/tron_bo_dich_vu/thiet_ke_thi_cong/thiet_ke_thi_cong_02.webp' ,
     ],
     "Thiết kế thi công, khảo sát mặt bằng."
   ),
@@ -663,9 +663,9 @@ export const FULLSERVICES = [
     "12a",
     ["bo_nhan_dien_thuong_hieu"],
     "Thiết Kế Nhận Diện Thương Hiệu",
-    '/images/tron_bo_dich_vu/nhan_dien_thuong_hieu/nhan_dien_thuong_hieu.png' ,
+    '/images/tron_bo_dich_vu/nhan_dien_thuong_hieu/nhan_dien_thuong_hieu.webp' ,
     [
-     '/images/tron_bo_dich_vu/nhan_dien_thuong_hieu/nhan_dien_thuong_hieu.png' ,
+     '/images/tron_bo_dich_vu/nhan_dien_thuong_hieu/nhan_dien_thuong_hieu.webp' ,
     ],
     "Thiết kế logo, màu sắc, concept thương hiệu nhất quán cho quán cà phê của bạn."
   ),
@@ -674,9 +674,9 @@ export const FULLSERVICES = [
     "13a",
     ["giay_phep_kinh_doanh"],
     "Đăng Ký Giấy Phép Kinh Doanh",
-    '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/giay_phep_kinh_doanh.png' ,
+    '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/giay_phep_kinh_doanh.webp' ,
     [
-      '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/giay_phep_kinh_doanh.png' ,
+      '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/giay_phep_kinh_doanh.webp' ,
     ],
     "Hỗ trợ thủ tục pháp lý, đăng ký kinh doanh nhanh chóng, tiết kiệm thời gian."
   ),
@@ -685,9 +685,9 @@ export const FULLSERVICES = [
     "13b",
     ["giay_phep_kinh_doanh"],
     "Đăng Ký Giấy Phép Vệ Sinh An Toàn Thực Phẩm (Hộ Kinh Doanh)",
-    '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/ho_kinh_doanh.png' ,
+    '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/ho_kinh_doanh.webp' ,
     [
-      '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/ho_kinh_doanh.png' ,
+      '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/ho_kinh_doanh.webp' ,
     ],
     "Hỗ trợ thủ tục pháp lý, đăng ký kinh doanh nhanh chóng, tiết kiệm thời gian."
   ),
@@ -696,9 +696,9 @@ export const FULLSERVICES = [
     "13c",
     ["giay_phep_kinh_doanh"],
     "Đăng Ký Giấy Phép Vệ Sinh An Toàn Thực Phẩm (Doanh Nghiệp)",
-    '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/doanh_nghiep.png' ,
+    '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/doanh_nghiep.webp' ,
     [
-      '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/doanh_nghiep.png' ,
+      '/images/tron_bo_dich_vu/giay_phep_kinh_doanh/doanh_nghiep.webp' ,
     ],
     "Hỗ trợ thủ tục pháp lý, đăng ký kinh doanh nhanh chóng, tiết kiệm thời gian."
   ),
@@ -734,15 +734,15 @@ export const CATINGREDIENTS = [
 ];
 
 export const INGREDIENTS = [
-    new Ingredient("SP000554", ["bot"], "Bột Mochi Lermao", "110,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
+    new Ingredient("SP000554", ["bot"], "Bột Mochi Lermao", "110,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000512", ["bot"], "Bột pudding tàu hũ vị phô mai 800gr", "115,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột pudding tàu hũ vị phô mai 800gr.webp'),
-    new Ingredient("SP000511", ["bot"], "Bột kem cheese vị muối biển", "205,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
-    new Ingredient("SP000510", ["bot"], "Bột màng sữa PHÔ MAI muối biển", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
+    new Ingredient("SP000511", ["bot"], "Bột kem cheese vị muối biển", "205,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000510", ["bot"], "Bột màng sữa PHÔ MAI muối biển", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000506", ["bot"], "Bột matcha trà xanh Bạch Dương 250g", "218,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột matcha trà xanh Bạch Dương 250g.webp'),
-    new Ingredient("SP000505", ["bot"], "Bột thạch thuỷ tinh Mao Mao", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
+    new Ingredient("SP000505", ["bot"], "Bột thạch thuỷ tinh Mao Mao", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000492", ["bot"], "Bột thạch Jelly Power 500g", "60,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột thạch Jelly Power 500g.webp'),
-    new Ingredient("SP000454", ["bot"], "Matcha Ceremonia Grade (100g)", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
-    new Ingredient("SP000453", ["bot"], "Matcha Culinary Grade (100g)", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
+    new Ingredient("SP000454", ["bot"], "Matcha Ceremonia Grade (100g)", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000453", ["bot"], "Matcha Culinary Grade (100g)", "0,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000431", ["bot"], "Bột pudding trứng Mole", "205,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột pudding trứng Mole.webp'),
     new Ingredient("SP000424", ["bot"], "Bột chanh Naivta 350gr", "100,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột chanh Naivta 350gr.webp'),
     new Ingredient("SP000423", ["bot"], "Muối hồng 200gr", "25,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Muối hồng 200gr.webp'),
@@ -753,7 +753,7 @@ export const INGREDIENTS = [
     new Ingredient("NL000337", ["bot"], "Bột Sương Sáo Đài Loan Herbal", "69,000", "Gói 400g", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột Sương Sáo Đài Loan Herbal.webp'),
     new Ingredient("SP000300", ["bot"], "Bột sữa chua Mao Mao", "125,000", "Gói 800g", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột sữa chua Mao Mao.webp'),
     new Ingredient("SP000261", ["bot"], "Bột Kem Không Sữa Mộc Lam ( Truyền Thống)", "80,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột Kem Không Sữa Mộc Lam ( Truyền Thống).webp'),
-    new Ingredient("SP000395", ["bot"], "Bột Kem Không Sữa Mộc Lam ( Truyền Thống)", "984,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/no_data.png'),
+    new Ingredient("SP000395", ["bot"], "Bột Kem Không Sữa Mộc Lam ( Truyền Thống)", "984,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000237", ["bot"], "Bột khoai môn Binbaoli", "132,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột khoai môn Binbaoli.webp'),
     new Ingredient("SP000035", ["bot"], "Bột Fraper Luave 1kg", "142,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột Fraper Luave 1kg.webp'),
     new Ingredient("SP000064", ["bot"], "Bột kem phô mai Eurodeli", "255,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/bot/Bột kem phô mai Eurodeli.webp'),
@@ -793,7 +793,7 @@ export const INGREDIENTS = [
     new Ingredient("SP000203", ["do_dong_lanh"], "Trân Châu Phomai Khoai Môn Tím Chesseball (ĐỒ ĐÔNG LẠNH)", "84,000", "25 viên/ vỉ", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/do_dong_lanh/Trân Châu Phomai Khoai Môn Tím Chesseball (ĐỒ ĐÔNG LẠNH).webp'),
     new Ingredient("SP000213", ["do_dong_lanh"], "Trân châu củ năng hồng Mao Mao 500g (ĐỒ ĐÔNG LẠNH)", "55,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/do_dong_lanh/Trân châu củ năng hồng Mao Mao 500g (ĐỒ ĐÔNG LẠNH).webp'),
     new Ingredient("SP000546", ["kem_suachua"], "Sữa nước Guangxi không chất béo 1kg", "120,000", "1kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/kem_suachua/Sữa nước Guangxi không chất béo 1kg.webp'),
-    new Ingredient("SP000536", ["kem_suachua"], "Sữa tươi Tiệt Trùng Western 1L", "29,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/kem_suachua/sua-tuoi-western.jpg'),
+    new Ingredient("SP000536", ["kem_suachua"], "Sữa tươi Tiệt Trùng Western 1L", "29,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/kem_suachua/sua-tuoi-western.webp'),
     new Ingredient("3517673314909", ["kem_suachua"], "SỮA ĐẶC NGÔI SAO PHƯƠNG NAM 1.284kg/ hộp", "65,000", "1.284kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/kem_suachua/SỮA ĐẶC NGÔI SAO PHƯƠNG NAM 1.284kg.webp'),
     new Ingredient("SP000364", ["kem_suachua"], "SỮA ĐẶC NGÔI SAO PHƯƠNG NAM 1.284kg/ hộp, 12 hộp/ thùng", "768,000", "1.284kg/ hộp, 12 hộp/ thùng", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/kem_suachua/SỮA ĐẶC NGÔI SAO PHƯƠNG NAM 1.284kg.webp'),
     new Ingredient("SP000054", ["kem_suachua"], "Sữa tươi tiệt trùng HAPPY BARN Sữa Ba Lan (không đường) 1L/ hộp", "30,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/kem_suachua/Sữa tươi tiệt trùng HAPPY BARN Sữa Ba Lan (không đường).webp'),
@@ -803,21 +803,21 @@ export const INGREDIENTS = [
     new Ingredient("SP000250", ["mut"], "Mứt dưa lưới Dedu 1.2kg", "110,000", "1.2kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt dưa lưới Dedu 1.2kg.webp'),
     new Ingredient("8935282904895", ["mut"], "Mứt vải & hoa hồng ANDROS CHUNKY 1KG", "179,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt vải & hoa hồng ANDROS CHUNKY 1KG.webp'),
     new Ingredient("SP000539", ["mut"], "Mứt chanh Kum quất", "110,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt chanh Kum quất.webp'),
-    new Ingredient("SP000537", ["mut"], "Mứt lê Lermao", "93,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
-    new Ingredient("SP000542", ["mut"], "Mứt nhãn Lermao", "135,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
+    new Ingredient("SP000537", ["mut"], "Mứt lê Lermao", "93,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000542", ["mut"], "Mứt nhãn Lermao", "135,000", "1L/ hộp", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000528", ["mut"], "Mứt dứa Lermao (MỨT THƠM MAOMAO)", "120,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt dứa Lermao (MỨT THƠM MAOMAO).webp'),
     new Ingredient("SP000538", ["mut"], "Mứt quế hoa Lermao", "110,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt quế hoa Lermao.webp'),
-    new Ingredient("SP000340", ["mut"], "Tép Bưởi Nước Đường Wonderful", "85,000", "850g/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
+    new Ingredient("SP000340", ["mut"], "Tép Bưởi Nước Đường Wonderful", "85,000", "850g/ hộp", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP00241", ["mut"], "Mứt XOÀI Mao Mao hộp 1.36kg", "108,000", "1.3kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt XOÀI Mao Mao hộp 1.36kg.webp'),
     new Ingredient("SP00240", ["mut"], "Mứt mật ong ĐÀO Mao Mao 1.36kg", "105,000", "1.3kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt mật ong ĐÀO Mao Mao 1.36kg.webp'),
     new Ingredient("SP000108", ["mut"], "Mứt đào Tainong 1.36kg", "105,000", "1.3kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt đào Tainong 1.36kg.webp'),
     new Ingredient("SP00239", ["mut"], "Mứt DÂU tây Mao Mao 1.36kg", "115,000", "1.3kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt DÂU tây Mao Mao 1.36kg.webp'),
     new Ingredient("SP000283", ["mut"], "Fruit mix Mãng Cầu Andros 820ml", "155,000", "820ml/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Fruit mix Mãng Cầu Andros 820ml.webp'),
-    new Ingredient("SP000496", ["mut"], "Mứt Quất Hồng Bì Mao Mao", "120,000", "1.2kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
-    new Ingredient("SP000545", ["mut"], "Mứt Dâu tằm Lermao", "98,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
+    new Ingredient("SP000496", ["mut"], "Mứt Quất Hồng Bì Mao Mao", "120,000", "1.2kg/ hộp", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000545", ["mut"], "Mứt Dâu tằm Lermao", "98,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000336", ["mut"], "Mứt Khoai Lang Tím Chunky", "135,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt Khoai Lang Tím Chunky.webp'),
-    new Ingredient("SP000509", ["mut"], "Mứt Hoa Nhài Mao Mao", "160,000", "1.2kg/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
-    new Ingredient("SP000568", ["mut"], "Mứt sầu riêng Labon", "230,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/no_data.png'),
+    new Ingredient("SP000509", ["mut"], "Mứt Hoa Nhài Mao Mao", "160,000", "1.2kg/ hộp", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000568", ["mut"], "Mứt sầu riêng Labon", "230,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000439", ["mut"], "Mứt Lá Dứa Mao Mao", "110,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt Lá Dứa Mao Mao.webp'),
     new Ingredient("SP000418", ["mut"], "Mứt khế ép Labon 1kg", "165,000", "1kg/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt khế ép Labon 1kg.webp'),
     new Ingredient("SP000197", ["mut"], "Mứt vải Boduo 1kg", "140,000", "1kg/ hũ", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/mut/Mứt vải Boduo 1kg.webp'),
@@ -833,11 +833,11 @@ export const INGREDIENTS = [
     new Ingredient("SP000076", ["siro"], "Siro monin matcha 0.7l", "220,000", "700ml/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Siro monin matcha 0.7l.webp'),
     new Ingredient("SP000326", ["siro"], "Sữa dừa Amo Pastel", "68,000", "1L/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Sữa dừa Amo Pastel.webp'),
     new Ingredient("SP000022", ["siro"], "Siro đường đen Mộc Lam", "110,000", "1.3kg/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Siro đường đen Mộc Lam.webp'),
-    new Ingredient("SP000386", ["siro"], "Syrup Torani Vải (Lychee) 750ml", "185,000", "750ml/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/no_data.png'),
+    new Ingredient("SP000386", ["siro"], "Syrup Torani Vải (Lychee) 750ml", "185,000", "750ml/ chai", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000067", ["siro"], "Socola chocolate hershey 1.36kg", "145,000", "1.36kg/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Socola chocolate hershey 1.36kg.webp'),
     new Ingredient("SP000347", ["siro"], "Siro Vanila Teissiere 700ml", "190,000", "750ml/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Siro Vanila Teissiere 700ml.webp'),
     new Ingredient("SP000229", ["siro"], "Siro Lựu Mao Mao", "165,000", "1.2kg/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Siro Lựu Mao Mao.webp'),
-    new Ingredient("SP000525", ["siro"], "Syrup Torani Bạc Hà Xanh", "0,000", "750ml/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/no_data.png'),
+    new Ingredient("SP000525", ["siro"], "Syrup Torani Bạc Hà Xanh", "0,000", "750ml/ chai", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000555", ["siro"], "Siro đường nâu chanti 1.3kg", "85,000", "1.3kg/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Siro đường nâu chanti 1.3kg.webp'),
     new Ingredient("SP000415", ["siro"], "Sốt Caramel ICE HOT", "170,000", "1kg/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Sốt Caramel ICE HOT.webp'),
     new Ingredient("SP000410", ["siro"], "Siro Davinci Hạt Dẻ 750ml", "184,000", "750ml/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/siro/Siro Davinci Hạt Dẻ 750ml.webp'),
@@ -857,11 +857,11 @@ export const INGREDIENTS = [
     new Ingredient("SP000398", ["topping"], "Hạt nổ yến mạch Mao Mao", "99,000", "850g/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Hạt nổ yến mạch Mao Mao.webp'),
     new Ingredient("SP000060", ["topping"], "Nha đam Xuân Thịnh", "36,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Nha đam Xuân Thịnh.webp'),
     new Ingredient("SP000140", ["topping"], "Vụn dừa nướng 1kg", "100,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Vụn dừa nướng 1kg.webp'),
-    new Ingredient("SP000556", ["topping"], "Hạt sen KT Food", "56,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/no_data.png'),
+    new Ingredient("SP000556", ["topping"], "Hạt sen KT Food", "56,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("8858878300010", ["topping"], "Chôm chôm ngâm đường AA 565gr", "62,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Chôm chôm ngâm đường AA 565gr.webp'),
     new Ingredient("SP000550", ["topping"], "Thạch nổ phô mai chảy 850gr", "135,000", "850g/ hộp", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Thạch nổ phô mai chảy 850gr.webp'),
-    new Ingredient("SP000535", ["topping"], "Vải ngâm Tim", "45,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/no_data.png'),
-    new Ingredient("SP000433", ["topping"], "Trân Châu OLONG MaoMao", "47,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/no_data.png'),
+    new Ingredient("SP000535", ["topping"], "Vải ngâm Tim", "45,000", "Chưa có dữ liệu", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000433", ["topping"], "Trân Châu OLONG MaoMao", "47,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000286", ["topping"], "Nha đam Đại Lộc", "37,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Nha đam Đại Lộc.webp'),
     new Ingredient("SP000050", ["topping"], "Cốm Màu Rắc", "175,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/topping/Cốm Màu Rắc.webp'),
     new Ingredient("SP000549", ["tra"], "Trà Kombucha 1L", "49,000", "1L/ chai", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Trà Kombucha 1L.webp'),
@@ -871,14 +871,14 @@ export const INGREDIENTS = [
     new Ingredient("SP000231", ["tra"], "Hồng Trà Truyền Thống Mộc Lam", "180,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Hồng Trà Truyền Thống Mộc Lam.webp'),
     new Ingredient("SP000455", ["tra"], "Trà Shan tuyết Mộc Lam PHA MÁY", "370,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Trà Shan tuyết Mộc Lam PHA MÁY.webp'),
     new Ingredient("SP000425", ["tra"], "Hồng trà đậm vị Mộc Lam 1kg", "320,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Hồng trà đậm vị Mộc Lam 1kg.webp'),
-    new Ingredient("SP000557", ["tra"], "Trà Đại Hồng Bào 1kg", "260,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/no_data.png'),
+    new Ingredient("SP000557", ["tra"], "Trà Đại Hồng Bào 1kg", "260,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000494", ["tra"], "Trà Shan Tuyết Mộc Lam", "359,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Trà Shan Tuyết Mộc Lam.webp'),
     new Ingredient("SP000346", ["tra"], "Trà Gạo Rang", "360,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Trà Gạo Rang.webp'),
-    new Ingredient("SP000566", ["tra"], "Trà Oolong Phong Lan 1kg", "390,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/no_data.png'),
-    new Ingredient("SP000541", ["tra"], "Trà OLONG kiều mạch 1kg", "360,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/no_data.png'),
-    new Ingredient("SP000531", ["tra"], "Hồng trà Sài Gòn - Túi 500gr", "360,000", "500g/ túi", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/no_data.png'),
+    new Ingredient("SP000566", ["tra"], "Trà Oolong Phong Lan 1kg", "390,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000541", ["tra"], "Trà OLONG kiều mạch 1kg", "360,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
+    new Ingredient("SP000531", ["tra"], "Hồng trà Sài Gòn - Túi 500gr", "360,000", "500g/ túi", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
     new Ingredient("SP000206", ["tra"], "Trà Pha Máy - OLONG Mộc Lam", "365,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/Trà Pha Máy - OLONG Mộc Lam.webp'),
-    new Ingredient("SP000574", ["tra"], "Trà Ô long Nhài thượng hạng Bạch Dương", "372,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Nguyen_lieu_pha_che/tra/no_data.png'),
+    new Ingredient("SP000574", ["tra"], "Trà Ô long Nhài thượng hạng Bạch Dương", "372,000", "1kg/ bịch", "Chưa có dữ liệu", '/images/Drink/no_data.png'),
 
 ];
 
@@ -889,8 +889,8 @@ export const DRINKS = [
         "Kombucha chanh dâu",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu.png",
+            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu.webp",
         ],
         `100ml Kombucha
       30g mứt dâu Lermao
@@ -907,8 +907,8 @@ export const DRINKS = [
         "Hồng hoa lệ chi",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/1. Hồng hoa lệ chi.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/1. Hồng hoa lệ chi bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/1. Hồng hoa lệ chi.png",
+            "/images/full/catdrink/Drink_GV_An_webp/1. Hồng hoa lệ chi bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/1. Hồng hoa lệ chi.webp",
         ],
         `100ml Trà hoa hồng
       50ml nước vải ép
@@ -926,8 +926,8 @@ export const DRINKS = [
         "Cung hỷ phát tài",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/2. Cung hỷ phát tài.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/2. Cung hỷ phát tài bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/2. Cung hỷ phát tài.png",
+            "/images/full/catdrink/Drink_GV_An_webp/2. Cung hỷ phát tài bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/2. Cung hỷ phát tài.webp",
         ],
         `100ml Hồng trà Mộc Lam
   30g Mứt đào Mao Mao
@@ -943,8 +943,8 @@ export const DRINKS = [
         "Lục ngọc thiên hương",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/3. Lục ngọc thiên hương.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/3. Lục ngọc thiên hương bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/3. Lục ngọc thiên hương.png",
+            "/images/full/catdrink/Drink_GV_An_webp/3. Lục ngọc thiên hương bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/3. Lục ngọc thiên hương.webp",
         ],
         `120ml Trà Oolong Phong Lan
   30g Mứt nhãn Lermao
@@ -960,8 +960,8 @@ export const DRINKS = [
         "Túy lựu đào hoa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/4. Túy lựu đào hoa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/4. Túy lựu đào hoa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/4. Túy lựu đào hoa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/4. Túy lựu đào hoa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/4. Túy lựu đào hoa.webp",
         ],
         `100ml Lục trà nhài
   30g Mứt đào Tainong
@@ -977,8 +977,8 @@ export const DRINKS = [
         "Kim lý hoa quế",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/5. Kim lý hoa quế.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/5. Kim lý hoa quế bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/5. Kim lý hoa quế.png",
+            "/images/full/catdrink/Drink_GV_An_webp/5. Kim lý hoa quế bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/5. Kim lý hoa quế.webp",
         ],
         `100ml Hồng trà Mộc Lam
   20g Mứt quế hoa Lermao
@@ -994,8 +994,8 @@ export const DRINKS = [
         "Oolong nhãn thanh trà",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/6. Oolong nhãn thanh trà.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/6. Oolong nhãn thanh trà bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/6. Oolong nhãn thanh trà.png",
+            "/images/full/catdrink/Drink_GV_An_webp/6. Oolong nhãn thanh trà bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/6. Oolong nhãn thanh trà.webp",
         ],
         `120ml Trà Oolong Truyền Thống
   30g Mứt nhãn Lermao
@@ -1011,8 +1011,8 @@ export const DRINKS = [
         "Hồng trà vàng son sủi bọt",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/7. Hồng trà vàng son sủi bọt.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/7. Hồng trà vàng son sủi bọt bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/7. Hồng trà vàng son sủi bọt.png",
+            "/images/full/catdrink/Drink_GV_An_webp/7. Hồng trà vàng son sủi bọt bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/7. Hồng trà vàng son sủi bọt.webp",
         ],
         `100ml Hồng trà đậm vị
   30ml Siro đường nâu Chanti
@@ -1028,8 +1028,8 @@ export const DRINKS = [
         "Oolong lài sữa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/8. Oolong lài sữa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/8. Oolong lài sữa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/8. Oolong lài sữa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/8. Oolong lài sữa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/8. Oolong lài sữa.webp",
         ],
         `120ml Trà Oolong Nhài
   40ml Sữa tươi tiệt trùng Happy Barn
@@ -1044,8 +1044,8 @@ export const DRINKS = [
         "Hồng trà sữa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/9. Hồng trà sữa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/9. Hồng trà sữa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/9. Hồng trà sữa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/9. Hồng trà sữa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/9. Hồng trà sữa.webp",
         ],
         `100ml Hồng trà Mộc Lam
   40ml Sữa tươi Western
@@ -1060,8 +1060,8 @@ export const DRINKS = [
         "Khoai môn kem lá dứa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/10. Khoai môn kem lá dứa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/10. Khoai môn kem lá dứa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/10. Khoai môn kem lá dứa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/10. Khoai môn kem lá dứa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/10. Khoai môn kem lá dứa.webp",
         ],
         `100ml Sữa tươi Happy Barn
   30g Bột khoai môn Binbaoli
@@ -1076,8 +1076,8 @@ export const DRINKS = [
         "Trà sữa hạt dẻ",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/11. Trà sữa hạt dẻ.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/11. Trà sữa hạt dẻ bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/11. Trà sữa hạt dẻ.png",
+            "/images/full/catdrink/Drink_GV_An_webp/11. Trà sữa hạt dẻ bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/11. Trà sữa hạt dẻ.webp",
         ],
         `100ml Hồng trà Mộc Lam
   20ml Siro Davinci Hạt Dẻ
@@ -1092,8 +1092,8 @@ export const DRINKS = [
         "Sầu riêng kem lá dứa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/12. Sầu riêng kem lá dứa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/12. Sầu riêng kem lá dứa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/12. Sầu riêng kem lá dứa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/12. Sầu riêng kem lá dứa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/12. Sầu riêng kem lá dứa.webp",
         ],
         `100ml Sữa tươi Happy Barn
   30g Mứt sầu riêng Labon
@@ -1108,8 +1108,8 @@ export const DRINKS = [
         "Hồng ngọc matcha",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/13. Hồng ngọc matcha.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/13. Hồng ngọc matcha bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/13. Hồng ngọc matcha.png",
+            "/images/full/catdrink/Drink_GV_An_webp/13. Hồng ngọc matcha bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/13. Hồng ngọc matcha.webp",
         ],
         `80ml Hồng trà Mộc Lam
   30g Bột matcha trà xanh Bạch Dương
@@ -1124,8 +1124,8 @@ export const DRINKS = [
         "Matcha latte",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/14. Matcha latte.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte.png",
+            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte.webp",
         ],
         `60ml Matcha Ceremonia
   100ml Sữa tươi Happy Barn
@@ -1140,8 +1140,8 @@ export const DRINKS = [
         "Matcha creamy (1)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/15. Matcha creamy (1).webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/15. Matcha creamy (1) bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/15. Matcha creamy (1).png",
+            "/images/full/catdrink/Drink_GV_An_webp/15. Matcha creamy (1) bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/15. Matcha creamy (1).webp",
         ],
         `100ml Matcha trà xanh Bạch Dương
   30ml Kem béo thực vật Ice Hot
@@ -1156,8 +1156,8 @@ export const DRINKS = [
         "Matcha milktea",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/16. Matcha milktea.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/16. Matcha milktea bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/16. Matcha milktea.png",
+            "/images/full/catdrink/Drink_GV_An_webp/16. Matcha milktea bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/16. Matcha milktea.webp",
         ],
         `100ml Trà Oolong Nhài
   20g Bột matcha trà xanh Bạch Dương
@@ -1172,8 +1172,8 @@ export const DRINKS = [
         "Đen đá",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/17. Đen đá.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá.png",
+            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá.webp",
         ],
         `60ml Cafe hạt Robusta pha phin
   20ml Siro đường nâu
@@ -1187,8 +1187,8 @@ export const DRINKS = [
         "Matcha Ice blended",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/18. Matcha Ice blended.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/18. Matcha Ice blended bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/18. Matcha Ice blended.png",
+            "/images/full/catdrink/Drink_GV_An_webp/18. Matcha Ice blended bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/18. Matcha Ice blended.webp",
         ],
         `80ml Sữa tươi Western
   30g Bột matcha trà xanh Bạch Dương
@@ -1203,8 +1203,8 @@ export const DRINKS = [
         "Oreo Ice Blended",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/19. Oreo Ice Blended.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/19. Oreo Ice Blended bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/19. Oreo Ice Blended.png",
+            "/images/full/catdrink/Drink_GV_An_webp/19. Oreo Ice Blended bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/19. Oreo Ice Blended.webp",
         ],
         `100ml Sữa tươi Happy Barn
   20g Bột Fraper Luave
@@ -1220,8 +1220,8 @@ export const DRINKS = [
         "Caramel Ice Blended",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/20. Caramel Ice Blended.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/20. Caramel Ice Blended bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/20. Caramel Ice Blended.png",
+            "/images/full/catdrink/Drink_GV_An_webp/20. Caramel Ice Blended bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/20. Caramel Ice Blended.webp",
         ],
         `100ml Sữa tươi Happy Barn
   20g Bột Frapper Ciel
@@ -1236,8 +1236,8 @@ export const DRINKS = [
         "Sữa đá",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/21. Sữa đá.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá.png",
+            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá.webp",
         ],
         `60ml Cafe phin Robusta
   40ml Sữa đặc Ngôi Sao Phương Nam
@@ -1251,8 +1251,8 @@ export const DRINKS = [
         "Bạc xỉu",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.png",
+            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
         ],
         `40ml Cafe phin Robusta
   60ml Sữa đặc Ngôi Sao Phương Nam
@@ -1267,8 +1267,8 @@ export const DRINKS = [
         "Cà phê muối",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/23. Cà phê muối.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối.png",
+            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối.webp",
         ],
         `50ml Cafe phin Robusta
   30ml Kem béo thực vật Ice Hot
@@ -1283,8 +1283,8 @@ export const DRINKS = [
         "Americano đá",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/24. Americano đá.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá.png",
+            "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá.webp",
         ],
         `60ml Cafe hạt Arabica pha espresso
   90ml Nước lọc
@@ -1298,8 +1298,8 @@ export const DRINKS = [
         "Matcha coco ice blended",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/25. Matcha coco ice blended.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/25. Matcha coco ice blended bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/25. Matcha coco ice blended.png",
+            "/images/full/catdrink/Drink_GV_An_webp/25. Matcha coco ice blended bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/25. Matcha coco ice blended.webp",
         ],
         `80ml Sữa tươi Happy Barn
   30g Bột matcha trà xanh Bạch Dương
@@ -1315,8 +1315,8 @@ export const DRINKS = [
         "Matcha taro ice blended",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/26. Matcha taro ice blended.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/26. Matcha taro ice blended bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/26. Matcha taro ice blended.png",
+            "/images/full/catdrink/Drink_GV_An_webp/26. Matcha taro ice blended bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/26. Matcha taro ice blended.webp",
         ],
         `80ml Sữa tươi Western
   20g Bột khoai môn Binbaoli
@@ -1332,8 +1332,8 @@ export const DRINKS = [
         "Cà phê cốt dừa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa.webp",
         ],
         `50ml Cafe phin Robusta
   40ml Sữa đặc Ngôi Sao Phương Nam
@@ -1348,8 +1348,8 @@ export const DRINKS = [
         "Latte nóng",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/28. Latte nóng.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng.png",
+            "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng.webp",
         ],
         `40ml Espresso Arabica
   150ml Sữa tươi Happy Barn đun nóng
@@ -1363,8 +1363,8 @@ export const DRINKS = [
         "Latte nóng (2)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/29. Latte nóng.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/29. Latte nóng bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/29. Latte nóng.png",
+            "/images/full/catdrink/Drink_GV_An_webp/29. Latte nóng bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/29. Latte nóng.webp",
         ],
         `Giống Latte nóng (1) nhưng có thêm 10ml Siro Vanila Teissiere
   Cho hương thơm nhẹ nhàng hơn`,
@@ -1377,8 +1377,8 @@ export const DRINKS = [
         "Cappuccino nóng",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/30. Cappuccino nóng.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng.png",
+            "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng.webp",
         ],
         `40ml Espresso Arabica
   100ml Sữa tươi đánh bọt
@@ -1392,8 +1392,8 @@ export const DRINKS = [
         "Americano đào",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/31. Americano đào.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/31. Americano đào bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/31. Americano đào.png",
+            "/images/full/catdrink/Drink_GV_An_webp/31. Americano đào bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/31. Americano đào.webp",
         ],
         `60ml Cafe hạt Arabica
   30ml Mứt đào Tainong
@@ -1408,8 +1408,8 @@ export const DRINKS = [
         "Bơ già dừa non",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/32. Bơ già dừa non.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/32. Bơ già dừa non bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/32. Bơ già dừa non.png",
+            "/images/full/catdrink/Drink_GV_An_webp/32. Bơ già dừa non bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/32. Bơ già dừa non.webp",
         ],
         `100ml Sữa tươi Western
   30ml Siro đường nâu
@@ -1424,8 +1424,8 @@ export const DRINKS = [
         "Cà phê sữa",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/33. Cà phê sữa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/33. Cà phê sữa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/33. Cà phê sữa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/33. Cà phê sữa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/33. Cà phê sữa.webp",
         ],
         `50ml Cafe phin Robusta
   40ml Sữa đặc Ngôi Sao Phương Nam
@@ -1439,8 +1439,8 @@ export const DRINKS = [
         "Coldbrew cam",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/34. Coldbrew cam.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/34. Coldbrew cam bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/34. Coldbrew cam.png",
+            "/images/full/catdrink/Drink_GV_An_webp/34. Coldbrew cam bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/34. Coldbrew cam.webp",
         ],
         `100ml Coldbrew Arabica
   30ml Nước cam tươi
@@ -1455,8 +1455,8 @@ export const DRINKS = [
         "Coldbrew Kombucha ổi",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/35. Coldbrew Kombucha ổi.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/35. Coldbrew Kombucha ổi bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/35. Coldbrew Kombucha ổi.png",
+            "/images/full/catdrink/Drink_GV_An_webp/35. Coldbrew Kombucha ổi bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/35. Coldbrew Kombucha ổi.webp",
         ],
         `80ml Coldbrew Arabica
   60ml Kombucha ổi hồng
@@ -1471,8 +1471,8 @@ export const DRINKS = [
         "Đào xoài macchiato",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/36. Đào xoài macchiato.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/36. Đào xoài macchiato bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/36. Đào xoài macchiato.png",
+            "/images/full/catdrink/Drink_GV_An_webp/36. Đào xoài macchiato bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/36. Đào xoài macchiato.webp",
         ],
         `100ml Trà Oolong Mộc Lam
   20g Mứt đào Mao Mao
@@ -1487,8 +1487,8 @@ export const DRINKS = [
         "Kombucha chanh dâu",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu.png",
+            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/37. Kombucha chanh dâu.webp",
         ],
         `100ml Kombucha
   30g Mứt dâu Lermao
@@ -1505,8 +1505,8 @@ export const DRINKS = [
         "Kombucha chanh vàng",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/38. Kombucha chanh vàng.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/38. Kombucha chanh vàng bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/38. Kombucha chanh vàng.png",
+            "/images/full/catdrink/Drink_GV_An_webp/38. Kombucha chanh vàng bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/38. Kombucha chanh vàng.webp",
         ],
         `100ml Kombucha
   30g Mứt chanh Kum quất
@@ -1521,8 +1521,8 @@ export const DRINKS = [
         "Kombucha táo đào",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/39. Kombucha táo đào.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/39. Kombucha táo đào bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/39. Kombucha táo đào.png",
+            "/images/full/catdrink/Drink_GV_An_webp/39. Kombucha táo đào bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/39. Kombucha táo đào.webp",
         ],
         `100ml Kombucha
   30g Mứt đào Mao Mao
@@ -1537,8 +1537,8 @@ export const DRINKS = [
         "Kombucha xoài chanh leo",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/40. Kombucha xoài chanh leo.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/40. Kombucha xoài chanh leo bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/40. Kombucha xoài chanh leo.png",
+            "/images/full/catdrink/Drink_GV_An_webp/40. Kombucha xoài chanh leo bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/40. Kombucha xoài chanh leo.webp",
         ],
         `100ml Kombucha
   30g Mứt xoài Mao Mao
@@ -1553,8 +1553,8 @@ export const DRINKS = [
         "Matcha Creamy (2)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/41. Matcha Creamy (2).webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/41. Matcha Creamy (2) bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/41. Matcha Creamy (2).png",
+            "/images/full/catdrink/Drink_GV_An_webp/41. Matcha Creamy (2) bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/41. Matcha Creamy (2).webp",
         ],
         `80ml Matcha trà xanh Bạch Dương
   20g Bột kem phô mai Eurodeli
@@ -1569,8 +1569,8 @@ export const DRINKS = [
         "Matcha đậu đỏ",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/42. Matcha đậu đỏ.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/42. Matcha đậu đỏ bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/42. Matcha đậu đỏ.png",
+            "/images/full/catdrink/Drink_GV_An_webp/42. Matcha đậu đỏ bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/42. Matcha đậu đỏ.webp",
         ],
         `100ml Matcha trà xanh Bạch Dương
   30g Đậu đỏ ngâm Mao Mao
@@ -1585,8 +1585,8 @@ export const DRINKS = [
         "Trà đào cam sả",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/43. Trà đào cam sả.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/43. Trà đào cam sả bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/43. Trà đào cam sả.png",
+            "/images/full/catdrink/Drink_GV_An_webp/43. Trà đào cam sả bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/43. Trà đào cam sả.webp",
         ],
         `120ml Lục trà nhài
   30g Mứt đào Mao Mao
@@ -1601,8 +1601,8 @@ export const DRINKS = [
         "Trà sen vàng",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/44. Trà sen vàng.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/44. Trà sen vàng bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/44. Trà sen vàng.png",
+            "/images/full/catdrink/Drink_GV_An_webp/44. Trà sen vàng bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/44. Trà sen vàng.webp",
         ],
         `120ml Trà Oolong Mộc Lam
   30g Mứt sen
@@ -1617,8 +1617,8 @@ export const DRINKS = [
         "Trà sữa bơ",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/45. Trà sữa bơ.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/45. Trà sữa bơ bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/45. Trà sữa bơ.png",
+            "/images/full/catdrink/Drink_GV_An_webp/45. Trà sữa bơ bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/45. Trà sữa bơ.webp",
         ],
         `100ml Hồng trà Mộc Lam
   30ml Siro đường nâu
@@ -1634,8 +1634,8 @@ export const DRINKS = [
         "Trà sữa chôm chôm",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/46. Trà sữa chôm chôm.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/46. Trà sữa chôm chôm bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/46. Trà sữa chôm chôm.png",
+            "/images/full/catdrink/Drink_GV_An_webp/46. Trà sữa chôm chôm bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/46. Trà sữa chôm chôm.webp",
         ],
         `100ml Hồng trà Mộc Lam
   40ml Sữa tươi Happy Barn
@@ -1650,8 +1650,8 @@ export const DRINKS = [
         "Trà sữa dâu",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/47. Trà sữa dâu.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/47. Trà sữa dâu bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/47. Trà sữa dâu.png",
+            "/images/full/catdrink/Drink_GV_An_webp/47. Trà sữa dâu bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/47. Trà sữa dâu.webp",
         ],
         `100ml Hồng trà Mộc Lam
   30g Mứt dâu Mao Mao
@@ -1666,8 +1666,8 @@ export const DRINKS = [
         "Trà sữa kem trứng nướng",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/48. Trà sữa kem trứng nướng.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/48. Trà sữa kem trứng nướng bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/48. Trà sữa kem trứng nướng.png",
+            "/images/full/catdrink/Drink_GV_An_webp/48. Trà sữa kem trứng nướng bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/48. Trà sữa kem trứng nướng.webp",
         ],
         `100ml Hồng trà Mộc Lam
   30ml Sữa tươi Happy Barn
@@ -1683,8 +1683,8 @@ export const DRINKS = [
         "Trà sữa trân châu đen",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/49. Trà sữa trân châu đen.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/49. Trà sữa trân châu đen bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/49. Trà sữa trân châu đen.png",
+            "/images/full/catdrink/Drink_GV_An_webp/49. Trà sữa trân châu đen bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/49. Trà sữa trân châu đen.webp",
         ],
         `100ml Hồng trà Mộc Lam
   40ml Sữa tươi Happy Barn
@@ -1699,8 +1699,8 @@ export const DRINKS = [
         "Trà vải",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/50. Trà vải.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/50. Trà vải bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/50. Trà vải.png",
+            "/images/full/catdrink/Drink_GV_An_webp/50. Trà vải bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/50. Trà vải.webp",
         ],
         `120ml Lục trà nhài
   30g Mứt vải Hoa hồng ColoMix
@@ -1715,8 +1715,8 @@ export const DRINKS = [
             "CAPPUCCINO NÓNG 350ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/30. Cappuccino nóng.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng.png",
+                "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/30. Cappuccino nóng.webp",
             ],
             `# Nguyên liệu
              18gr Cà phê hạt
@@ -1737,8 +1737,8 @@ export const DRINKS = [
             "CAPPUCCINO ĐÁ 500ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.png",
+                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
             ],
             `# Nguyên liệu
              18gr Cà phê hạt
@@ -1779,8 +1779,8 @@ export const DRINKS = [
                     "AMERICANO ĐÁ 500ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/24. Americano đá.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá.png",
+                "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/24. Americano đá.webp",
             ],
                     `# Nguyên liệu
                      18gr Cà phê hạt
@@ -1797,8 +1797,8 @@ export const DRINKS = [
                     "LATTE NÓNG 350ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/28. Latte nóng.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng.png",
+                "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/28. Latte nóng.webp",
             ],
                     `# Nguyên liệu
                      10gr Cà phê hạt
@@ -1819,8 +1819,8 @@ export const DRINKS = [
                     "LATTE ĐÁ 500ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.png",
+                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
             ],
                     `# Nguyên liệu
                      18gr Cà phê hạt
@@ -1840,8 +1840,8 @@ export const DRINKS = [
                     "ĐEN ĐÁ 500ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/17. Đen đá.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá.png",
+                "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá.webp",
             ],
                     `# Nguyên liệu
                      18gr Cà phê hạt
@@ -1859,8 +1859,8 @@ export const DRINKS = [
                     "CÀ PHÊ SỮA ĐÁ 500ml",
             "/images/thumbnails/catdrink/Drink_GV_An_webp/21. Sữa đá.webp",
             [
-                "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá bg.png",
-                "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá.png",
+                "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá bg.webp",
+                "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá.webp",
             ],
                     `# Nguyên liệu
                      18gr Cà phê hạt
@@ -1879,8 +1879,8 @@ export const DRINKS = [
                     "OSMANTHUS COFFEE FUSION 500ml",
             "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/1. OSMANTHUS COFFEE FUSION 500ml.webp",
             [
-                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/1. OSMANTHUS COFFEE FUSION 500ml bg.png",
-                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/1. OSMANTHUS COFFEE FUSION 500ml.png",
+                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/1. OSMANTHUS COFFEE FUSION 500ml bg.webp",
+                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/1. OSMANTHUS COFFEE FUSION 500ml_png.webp",
             ],
                     `# Nguyên liệu
                     20gr Mứt quế hoa
@@ -1901,8 +1901,8 @@ export const DRINKS = [
                     "UBE LATTE 500ml",
             "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/2. UBE LATTE 500ml.webp",
             [
-                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/2. UBE LATTE 500ml bg.png",
-                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/2. UBE LATTE 500ml.png",
+                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/2. UBE LATTE 500ml bg.webp",
+                "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/2. UBE LATTE 500ml_png.webp",
             ],
                     `# Nguyên liệu
                     20ml Nước nóng
@@ -1925,8 +1925,8 @@ export const DRINKS = [
                     "OAT COFFEE 500ml",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.png",
+            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
         ],
                     `# Nguyên liệu
                     18gr Cà phê hạt
@@ -1947,8 +1947,8 @@ export const DRINKS = [
                     "ĐEN ĐÁ (500ml)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/17. Đen đá.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá.png",
+            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/17. Đen đá.webp",
         ],
                     `# Nguyên liệu
                     50ml Cốt cà phê
@@ -1967,8 +1967,8 @@ export const DRINKS = [
                     "SỮA ĐÁ (500ml)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/21. Sữa đá.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá.png",
+            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/21. Sữa đá.webp",
         ],
                     `# Nguyên liệu
                     50ml Cốt cà phê
@@ -1987,8 +1987,8 @@ export const DRINKS = [
                     "BẠC XỈU (500ml)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.png",
+            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/22. Bạc xỉu.webp",
         ],
                     `# Nguyên liệu
                     35ml Cốt cà phê
@@ -2009,8 +2009,8 @@ export const DRINKS = [
                     "CÀ PHÊ MUỐI (500ml)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/23. Cà phê muối.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối.png",
+            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/23. Cà phê muối.webp",
         ],
                     `# Nguyên liệu
                     50ml Cốt cà phê
@@ -2030,8 +2030,8 @@ export const DRINKS = [
                     "CÀ PHÊ CỐT DỪA (500ml)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa.png",
+            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/27. Cà phê cốt dừa.webp",
         ],
                     `# Nguyên liệu
                     100ml Cốt dừa
@@ -2052,8 +2052,8 @@ export const DRINKS = [
                     "CÀ PHÊ KEM TRỨNG (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/3. CÀ PHÊ KEM TRỨNG (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/3. CÀ PHÊ KEM TRỨNG (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/3. CÀ PHÊ KEM TRỨNG (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/3. CÀ PHÊ KEM TRỨNG (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/3. CÀ PHÊ KEM TRỨNG (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     50ml Cốt cà phê
@@ -2073,8 +2073,8 @@ export const DRINKS = [
                     "CACAO KEM TRỨNG/KEM MUỐI (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/4. CACAO KEM TRỨNGKEM MUỐI (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/4. CACAO KEM TRỨNGKEM MUỐI (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/4. CACAO KEM TRỨNGKEM MUỐI (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/4. CACAO KEM TRỨNGKEM MUỐI (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/4. CACAO KEM TRỨNGKEM MUỐI (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     ~10gr Bột cacao
@@ -2096,8 +2096,8 @@ new Drink(
                     "MATCHA LATTE (freshmilk/oatmilk/organic milk/cocomilk) (500ml)",
         "/images/thumbnails/catdrink/Drink_GV_An_webp/14. Matcha latte.webp",
         [
-            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte bg.png",
-            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte.png",
+            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte bg.webp",
+            "/images/full/catdrink/Drink_GV_An_webp/14. Matcha latte.webp",
         ],
                     `# Nguyên liệu
                     100ml Sữa tươi
@@ -2118,8 +2118,8 @@ new Drink(
                     "MATCHA & FLOWER (500ml) (matcha chanh hoa)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/5. MATCHA & FLOWER (500ml) (matcha chanh hoa).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/5. MATCHA & FLOWER (500ml) (matcha chanh hoa) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/5. MATCHA & FLOWER (500ml) (matcha chanh hoa).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/5. MATCHA & FLOWER (500ml) (matcha chanh hoa) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/5. MATCHA & FLOWER (500ml) (matcha chanh hoa)_png.webp",
         ],
                     `# Nguyên liệu
                     40gr Thạch quế hoa
@@ -2142,8 +2142,8 @@ new Drink(
                     "Sinh tố Bơ",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/6. Sinh tố bơ.webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/6. Sinh tố bơ bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/6. Sinh tố bơ.png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/6. Sinh tố bơ bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/6. Sinh tố bơ_png.webp",
         ],
                     `# Nguyên liệu
                     100gr Bơ
@@ -2166,8 +2166,8 @@ new Drink(
                     "Sinh tố Dâu",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/7. Sinh tố dâu.webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/7. Sinh tố dâu bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/7. Sinh tố dâu.png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/7. Sinh tố dâu bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/7. Sinh tố dâu_png.webp",
         ],
                     `# Nguyên liệu
                     100gr Dâu tươi
@@ -2190,8 +2190,8 @@ new Drink(
                     "Sinh tố Dứa (Thơm)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/8. Sinh tố Dứa (Thơm).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/8. Sinh tố Dứa (Thơm) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/8. Sinh tố Dứa (Thơm).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/8. Sinh tố Dứa (Thơm) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/8. Sinh tố Dứa (Thơm)_png.webp",
         ],
                     `# Nguyên liệu
                     100gr Dứa (Thơm)
@@ -2214,8 +2214,8 @@ new Drink(
                     "BLUEBERRY TEA (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/9. BLUEBERRY TEA (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/9. BLUEBERRY TEA (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/9. BLUEBERRY TEA (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/9. BLUEBERRY TEA (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/9. BLUEBERRY TEA (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     100ml Lục trà
@@ -2237,8 +2237,8 @@ new Drink(
                     "GREEN GRAPE TEA (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/10. GREEN GRAPE TEA (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/10. GREEN GRAPE TEA (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/10. GREEN GRAPE TEA (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/10. GREEN GRAPE TEA (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/10. GREEN GRAPE TEA (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     100ml Lục trà
@@ -2260,8 +2260,8 @@ new Drink(
                     "PEACHPOME TEA (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/11. PEACHPOME TEA (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/11. PEACHPOME TEA (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/11. PEACHPOME TEA (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/11. PEACHPOME TEA (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/11. PEACHPOME TEA (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     100ml Lục trà
@@ -2284,8 +2284,8 @@ new Drink(
                     "ORANGE TEA (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/12. ORANGE TEA (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/12. ORANGE TEA (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/12. ORANGE TEA (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/12. ORANGE TEA (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/12. ORANGE TEA (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     100ml Lục trà
@@ -2305,8 +2305,8 @@ new Drink(
                     "PEAR TEA (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/13. PEAR TEA (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/13. PEAR TEA (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/13. PEAR TEA (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/13. PEAR TEA (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/13. PEAR TEA (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     100ml Lục trà
@@ -2327,8 +2327,8 @@ new Drink(
                     "LEMONADE SPARKLING (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/14. LEMONADE SPARKLING (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/14. LEMONADE SPARKLING (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/14. LEMONADE SPARKLING (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/14. LEMONADE SPARKLING (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/14. LEMONADE SPARKLING (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     20ml Kumquat
@@ -2349,8 +2349,8 @@ new Drink(
                     "ROSE SPARKLING TEA (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/15. ROSE SPARKLING TEA (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/15. ROSE SPARKLING TEA (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/15. ROSE SPARKLING TEA (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/15. ROSE SPARKLING TEA (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/15. ROSE SPARKLING TEA (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     30ml Trà hoa hồng
@@ -2373,8 +2373,8 @@ new Drink(
                     "GRAPEFRUIT SPARKLING (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/16. GRAPEFRUIT SPARKLING (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/16. GRAPEFRUIT SPARKLING (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/16. GRAPEFRUIT SPARKLING (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/16. GRAPEFRUIT SPARKLING (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/16. GRAPEFRUIT SPARKLING (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     10gr Cam vàng
@@ -2396,8 +2396,8 @@ new Drink(
                     "GREEN GRAPE SPARKLING (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/17. GREEN GRAPE SPARKLING (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/17. GREEN GRAPE SPARKLING (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/17. GREEN GRAPE SPARKLING (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/17. GREEN GRAPE SPARKLING (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/17. GREEN GRAPE SPARKLING (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     20gr Mứt nho
@@ -2418,8 +2418,8 @@ new Drink(
                     "DEEP BLUE SPARKLING (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/18. DEEP BLUE SPARKLING (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/18. DEEP BLUE SPARKLING (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/18. DEEP BLUE SPARKLING (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/18. DEEP BLUE SPARKLING (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/18. DEEP BLUE SPARKLING (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     10gr Cam vàng
@@ -2439,8 +2439,8 @@ new Drink(
                     "CINNAMON HOT TEA (350ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/19. CINNAMON HOT TEA (350ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/19. CINNAMON HOT TEA (350ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/19. CINNAMON HOT TEA (350ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/19. CINNAMON HOT TEA (350ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/19. CINNAMON HOT TEA (350ml)_png.webp",
         ],
                     `# Nguyên liệu
                     4gr Quế cây
@@ -2462,8 +2462,8 @@ new Drink(
                     "OSMANTHUS HONEY TEA HOT (350ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/20. OSMANTHUS HONEY TEA HOT (350ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/20. OSMANTHUS HONEY TEA HOT (350ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/20. OSMANTHUS HONEY TEA HOT (350ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/20. OSMANTHUS HONEY TEA HOT (350ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/20. OSMANTHUS HONEY TEA HOT (350ml)_png.webp",
         ],
                     `# Nguyên liệu
                     20gr Mứt quế hoa
@@ -2482,8 +2482,8 @@ new Drink(
                     "OSMANTHUS HONEY TEA ICED (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/21. OSMANTHUS HONEY TEA ICED (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/21. OSMANTHUS HONEY TEA ICED (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/21. OSMANTHUS HONEY TEA ICED (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/21. OSMANTHUS HONEY TEA ICED (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/21. OSMANTHUS HONEY TEA ICED (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     100ml Lục trà
@@ -2502,8 +2502,8 @@ new Drink(
                     "ROSE ICED (500ml)",
         "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/22. ROSE ICED (500ml).webp",
         [
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/22. ROSE ICED (500ml) bg.png",
-            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/22. ROSE ICED (500ml).png",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/22. ROSE ICED (500ml) bg.webp",
+            "/images/Katy_Thao_25102025/Katy_Thao_25102025/hinh_anh_xu_ly/22. ROSE ICED (500ml)_png.webp",
         ],
                     `# Nguyên liệu
                     4gr Quế cây
@@ -2641,13 +2641,13 @@ export const NITROSODAS = [
         "Giới thiệu máy Nitrogen công nghệ mới",
         "️Máy pha chế với công nghệ Nitrogen thế hệ mới",
         "🎥 Cùng xem video để khám phá sức mạnh của Nitrogen trong pha chế nhé!",
-        "/images/may_nitro_soda/gioi_thieu_may/gioi_thieu_nitro_soda.png",
+        "/images/may_nitro_soda/gioi_thieu_may/gioi_thieu_nitro_soda.webp",
         [
             "/images/may_nitro_soda/gioi_thieu_may/gioi_thieu_nitro_soda.mp4",
-            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_1voi.jpg",
-            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_2voi.jpg",
-            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_3voi.jpg",
-            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_4voi.jpg",
+            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_1voi.webp",
+            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_2voi.webp",
+            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_3voi.webp",
+            "/images/may_nitro_soda/gioi_thieu_may/may_nitro_soda_4voi.webp",
         ]
     ),
         new NitroSoda(
@@ -2656,14 +2656,14 @@ export const NITROSODAS = [
         "Thông tin máy Nitro Soda",
         "Máy Nitro Soda pha trà và cà phê có từ 1 vòi đến 4 vòi để bạn lựa chọn",
         "Bạn có thể pha các loại đồ uống hot trend như: KOMBUCHA SODA, TRÀ SHAN TUYẾT THĂNG HOA, CAFE NITROGEN, Ô LONG NITRO TEA",
-        "/images/Course/Nang_Cap_Menu/may01.jpg",
+        "/images/Course/Nang_Cap_Menu/may01.webp",
         [
-            "/images/Course/Nang_Cap_Menu/may01.jpg",
-            "/images/Course/Nang_Cap_Menu/may02.jpg",
-            "/images/Course/Nang_Cap_Menu/may03.jpg",
-            "/images/Course/Nang_Cap_Menu/may04.jpg",
-            "/images/Course/Nang_Cap_Menu/voi1_voi2.PNG",
-            "/images/Course/Nang_Cap_Menu/voi3_voi4.PNG",
+            "/images/Course/Nang_Cap_Menu/may01.webp",
+            "/images/Course/Nang_Cap_Menu/may02.webp",
+            "/images/Course/Nang_Cap_Menu/may03.webp",
+            "/images/Course/Nang_Cap_Menu/may04.webp",
+            "/images/Course/Nang_Cap_Menu/voi1_voi2.webp",
+            "/images/Course/Nang_Cap_Menu/voi3_voi4.webp",
         ]
     ),
         new NitroSoda(
@@ -2685,7 +2685,7 @@ export const NITROSODAS = [
             "Không chỉ đơn thuần là học pha chế, bạn sẽ tiếp cận được công nghệ tiên phong từ Học Viện Cà Phê 🍸 🍹",
             `Khám phá những ly đồ uống BẮT MẮT, BẮT TREND.
             Không cần lắc, chỉ cần rót là đã có ly đồ uống thơm ngon và quan trọng nhất là giữ chân khách hàng bằng vị giác.`,
-            "/images/may_nitro_soda/khoa_nang_cap_menu/nang_cap_menu.jpg",
+            "/images/may_nitro_soda/khoa_nang_cap_menu/nang_cap_menu.webp",
             [
                 "/images/may_nitro_soda/khoa_nang_cap_menu/nangcapmenu.mp4",
             ]
@@ -2696,16 +2696,16 @@ export const NITROSODAS = [
             "Học Viện Cà Phê",
             "Lắp máy Nitrogen tại Học Viện Cà Phê.",
             "🎥 Cùng xem video để khám phá sức mạnh của Nitrogen trong pha chế nhé!",
-            "/images/may_nitro_soda/setup_quan/hvcp/lapmay_hvcp.jpg",
+            "/images/may_nitro_soda/setup_quan/hvcp/lapmay_hvcp.webp",
             [
                 "/images/may_nitro_soda/setup_quan/hvcp/lapmay_hvcp.mp4",
-                "/images/may_nitro_soda/setup_quan/hvcp/tra.jpg",
+                "/images/may_nitro_soda/setup_quan/hvcp/tra.webp",
                 "/images/may_nitro_soda/setup_quan/hvcp/tra0.jpg",
-                "/images/may_nitro_soda/setup_quan/hvcp/tra1.jpg",
-                "/images/may_nitro_soda/setup_quan/hvcp/tra2.jpg",
-                "/images/may_nitro_soda/setup_quan/hvcp/tra3.jpg",
-                "/images/may_nitro_soda/setup_quan/hvcp/tra4.jpg",
-                "/images/may_nitro_soda/setup_quan/hvcp/tra5.jpg",
+                "/images/may_nitro_soda/setup_quan/hvcp/tra1.webp",
+                "/images/may_nitro_soda/setup_quan/hvcp/tra2.webp",
+                "/images/may_nitro_soda/setup_quan/hvcp/tra3.webp",
+                "/images/may_nitro_soda/setup_quan/hvcp/tra4.webp",
+                "/images/may_nitro_soda/setup_quan/hvcp/tra5.webp",
 
             ]
         ),
@@ -2715,18 +2715,18 @@ export const NITROSODAS = [
             "Kom Phê Cha",
             "Lắp máy Nitrogen tại quán Kom Phê Cha.",
             "🎥 Cùng xem video để khám phá sức mạnh của Nitrogen trong pha chế nhé!",
-            "/images/may_nitro_soda/setup_quan/komphecha/lapmay_komphecha.jpg",
+            "/images/may_nitro_soda/setup_quan/komphecha/lapmay_komphecha.webp",
             [
                 "/images/may_nitro_soda/setup_quan/komphecha/lapmay_komphecha.mp4",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha1.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha2.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha3.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha4.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha5.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha6.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha7.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha8.jpg",
-                "/images/may_nitro_soda/setup_quan/komphecha/komphecha9.jpg",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha1.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha2.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha3.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha4.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha5.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha6.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha7.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha8.webp",
+                "/images/may_nitro_soda/setup_quan/komphecha/komphecha9.webp",
             ]
         ),
         new NitroSoda(
@@ -2738,11 +2738,11 @@ export const NITROSODAS = [
             "/images/may_nitro_soda/setup_quan/bachduong/bachduong.jpg",
             [
                 "/images/may_nitro_soda/setup_quan/bachduong/bachduong.mp4",
-                "/images/may_nitro_soda/setup_quan/bachduong/bachduong0.jpg",
-                "/images/may_nitro_soda/setup_quan/bachduong/bachduong1.jpg",
-                "/images/may_nitro_soda/setup_quan/bachduong/bachduong2.jpg",
-                "/images/may_nitro_soda/setup_quan/bachduong/bachduong3.jpg",
-                "/images/may_nitro_soda/setup_quan/bachduong/bachduong4.jpg",
+                "/images/may_nitro_soda/setup_quan/bachduong/bachduong0.webp",
+                "/images/may_nitro_soda/setup_quan/bachduong/bachduong1.webp",
+                "/images/may_nitro_soda/setup_quan/bachduong/bachduong2.webp",
+                "/images/may_nitro_soda/setup_quan/bachduong/bachduong3.webp",
+                "/images/may_nitro_soda/setup_quan/bachduong/bachduong4.webp",
             ]
         ),
     new NitroSoda(
@@ -2754,11 +2754,11 @@ export const NITROSODAS = [
                 "/images/may_nitro_soda/setup_quan/bachduong/bachduong.jpg",
                 [
                     "/images/may_nitro_soda/setup_quan/bachduong/bachduong.mp4",
-                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong0.jpg",
-                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong1.jpg",
-                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong2.jpg",
-                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong3.jpg",
-                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong4.jpg",
+                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong0.webp",
+                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong1.webp",
+                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong2.webp",
+                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong3.webp",
+                    "/images/may_nitro_soda/setup_quan/bachduong/bachduong4.webp",
                 ]
             ),
 ];
@@ -2769,11 +2769,11 @@ export const COURSES = [
         "Danh Sách Các Khóa Học Pha Chế",
         "Mỗi khóa học sẽ có thời gian học khác nhau",
         "Xem thêm chi tiết trong ảnh",
-        "/images/Course/Danh_Sach_Khoa_Hoc/danh_sach.jpg",
+        "/images/Course/Danh_Sach_Khoa_Hoc/danh_sach.webp",
         [
-            "/images/Course/Danh_Sach_Khoa_Hoc/danh_sach.jpg",
-            "/images/Course/Truyen_Thong/menu_truyen_thong.png",
-            "/images/Course/Hien_Dai/menu_hien_dai.png",
+            "/images/Course/Danh_Sach_Khoa_Hoc/danh_sach.webp",
+            "/images/Course/Truyen_Thong/menu_truyen_thong.webp",
+            "/images/Course/Hien_Dai/menu_hien_dai.webp",
             "/images/Course/Nang_Cap_Menu/menu_nang_cap.PNG",
         ]
     ),
@@ -2783,12 +2783,12 @@ export const COURSES = [
         "Tổng Hợp Truyền Thống",
         "3 Ngày (6 Buổi)",
         "5,200,000",
-        "/images/Course/Truyen_Thong/truyen_thong_1.png",
+        "/images/Course/Truyen_Thong/truyen_thong_1.webp",
         [
-            "/images/Course/Truyen_Thong/truyen_thong_1.png",
-            "/images/Course/Truyen_Thong/truyen_thong_2.png",
-            "/images/Course/Truyen_Thong/truyen_thong_3.png",
-            "/images/Course/Truyen_Thong/menu_truyen_thong.png",
+            "/images/Course/Truyen_Thong/truyen_thong_1.webp",
+            "/images/Course/Truyen_Thong/truyen_thong_2.webp",
+            "/images/Course/Truyen_Thong/truyen_thong_3.webp",
+            "/images/Course/Truyen_Thong/menu_truyen_thong.webp",
         ]
     ),
     new Course(
@@ -2797,13 +2797,13 @@ export const COURSES = [
         "Tổng Hợp Hiện Đại",
         "4 Ngày (8 Buổi)",
         "7,500,000",
-        "/images/Course/Hien_Dai/hien_dai_1.png",
+        "/images/Course/Hien_Dai/hien_dai_1.webp",
         [
-            "/images/Course/Hien_Dai/hien_dai_1.png",
-            "/images/Course/Hien_Dai/hien_dai_2.png",
-            "/images/Course/Hien_Dai/hien_dai_3.png",
-            "/images/Course/Hien_Dai/hien_dai_4.png",
-            "/images/Course/Hien_Dai/menu_hien_dai.png",
+            "/images/Course/Hien_Dai/hien_dai_1.webp",
+            "/images/Course/Hien_Dai/hien_dai_2.webp",
+            "/images/Course/Hien_Dai/hien_dai_3.webp",
+            "/images/Course/Hien_Dai/hien_dai_4.webp",
+            "/images/Course/Hien_Dai/menu_hien_dai.webp",
         ]
     ),
     new Course(
@@ -2812,10 +2812,10 @@ export const COURSES = [
         "Cà Phê Máy - Cacao & Socola",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Hien_Dai/hien_dai_1.png",
+        "/images/Course/Hien_Dai/hien_dai_1.webp",
         [
-            "/images/Course/Hien_Dai/hien_dai_1.png",
-            "/images/Course/Hien_Dai/menu_hien_dai.png",
+            "/images/Course/Hien_Dai/hien_dai_1.webp",
+            "/images/Course/Hien_Dai/menu_hien_dai.webp",
         ]
     ),
     new Course(
@@ -2824,10 +2824,10 @@ export const COURSES = [
         "Trà Sữa - Topping",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Truyen_Thong/truyen_thong_2.png",
+        "/images/Course/Truyen_Thong/truyen_thong_2.webp",
         [
-            "/images/Course/Truyen_Thong/truyen_thong_2.png",
-            "/images/Course/Truyen_Thong/menu_truyen_thong.png",
+            "/images/Course/Truyen_Thong/truyen_thong_2.webp",
+            "/images/Course/Truyen_Thong/menu_truyen_thong.webp",
         ]
     ),
     new Course(
@@ -2836,10 +2836,10 @@ export const COURSES = [
         "Cà Phê Phin - Cacao & Socola - Đá Xay & Sinh Tố - Sữa Chua",
         "1 Ngày (2 Buổi)",
         "2,200,000",
-        "/images/Course/Truyen_Thong/truyen_thong_3.png",
+        "/images/Course/Truyen_Thong/truyen_thong_3.webp",
         [
-            "/images/Course/Truyen_Thong/truyen_thong_3.png",
-            "/images/Course/Truyen_Thong/menu_truyen_thong.png",
+            "/images/Course/Truyen_Thong/truyen_thong_3.webp",
+            "/images/Course/Truyen_Thong/menu_truyen_thong.webp",
         ]
     ),
     new Course(
@@ -2848,9 +2848,9 @@ export const COURSES = [
         "Cà Phê Máy Chuyên Sâu",
         "3 Ngày (6 Buổi)",
         "8,300,000",
-        "/images/Course/Ca_Phe_May/ca_phe_may_chuyen_sau.jpg",
+        "/images/Course/Ca_Phe_May/ca_phe_may_chuyen_sau.webp",
         [
-            "/images/Course/Ca_Phe_May/ca_phe_may_chuyen_sau.jpg",
+            "/images/Course/Ca_Phe_May/ca_phe_may_chuyen_sau.webp",
         ]
     ),
     new Course(
@@ -2859,10 +2859,10 @@ export const COURSES = [
         "Trà Pha Máy - Topping",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Hien_Dai/hien_dai_2.png",
+        "/images/Course/Hien_Dai/hien_dai_2.webp",
         [
-            "/images/Course/Hien_Dai/hien_dai_2.png",
-            "/images/Course/Hien_Dai/menu_hien_dai.png",
+            "/images/Course/Hien_Dai/hien_dai_2.webp",
+            "/images/Course/Hien_Dai/menu_hien_dai.webp",
         ]
     ),
     new Course(
@@ -2871,10 +2871,10 @@ export const COURSES = [
         "Cocomilk - Đá Xay Hiện Đại - Sinh Tố",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Hien_Dai/hien_dai_3.png",
+        "/images/Course/Hien_Dai/hien_dai_3.webp",
         [
-            "/images/Course/Hien_Dai/hien_dai_3.png",
-            "/images/Course/Hien_Dai/menu_hien_dai.png",
+            "/images/Course/Hien_Dai/hien_dai_3.webp",
+            "/images/Course/Hien_Dai/menu_hien_dai.webp",
         ]
     ),
     new Course(
@@ -2883,10 +2883,10 @@ export const COURSES = [
         "Trà Kombucha - Matcha - Topping",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Hien_Dai/hien_dai_4.png",
+        "/images/Course/Hien_Dai/hien_dai_4.webp",
         [
-            "/images/Course/Hien_Dai/hien_dai_4.png",
-            "/images/Course/Hien_Dai/menu_hien_dai.png",
+            "/images/Course/Hien_Dai/hien_dai_4.webp",
+            "/images/Course/Hien_Dai/menu_hien_dai.webp",
         ]
     ),
     new Course(
@@ -2895,17 +2895,17 @@ export const COURSES = [
         "Nâng Cấp Menu",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Nang_Cap_Menu/nang_cap_menu.jpg",
+        "/images/Course/Nang_Cap_Menu/nang_cap_menu.webp",
         [
-            "/images/Course/Nang_Cap_Menu/nang_cap_menu.jpg",
+            "/images/Course/Nang_Cap_Menu/nang_cap_menu.webp",
             "/images/Course/Nang_Cap_Menu/menu_nang_cap.PNG",
-            "/images/Course/Nang_Cap_Menu/voi1_voi2.PNG",
-            "/images/Course/Nang_Cap_Menu/voi3_voi4.PNG",
-            "/images/Course/Nang_Cap_Menu/may01.jpg",
-            "/images/Course/Nang_Cap_Menu/may02.jpg",
-            "/images/Course/Nang_Cap_Menu/may03.jpg",
-            "/images/Course/Nang_Cap_Menu/may04.jpg",
-            "/images/Course/Nang_Cap_Menu/maynitrogen.jpg",
+            "/images/Course/Nang_Cap_Menu/voi1_voi2.webp",
+            "/images/Course/Nang_Cap_Menu/voi3_voi4.webp",
+            "/images/Course/Nang_Cap_Menu/may01.webp",
+            "/images/Course/Nang_Cap_Menu/may02.webp",
+            "/images/Course/Nang_Cap_Menu/may03.webp",
+            "/images/Course/Nang_Cap_Menu/may04.webp",
+            "/images/Course/Nang_Cap_Menu/maynitrogen.webp",
         ]
     ),
     new Course(
@@ -2914,9 +2914,9 @@ export const COURSES = [
         "Cà Phê Máy Cơ Bản",
         "1 Ngày (2 Buổi)",
         "2,500,000",
-        "/images/Course/Ca_Phe_May/ca_phe_may_co_ban.png",
+        "/images/Course/Ca_Phe_May/ca_phe_may_co_ban.webp",
         [
-            "/images/Course/Ca_Phe_May/ca_phe_may_co_ban.png",
+            "/images/Course/Ca_Phe_May/ca_phe_may_co_ban.webp",
         ]
     ),
 
